@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-28T07:54:39Z",
+  "generated_at": "2026-11-28T20:09:38Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 4,
-    "success": 67,
-    "skipped": 36,
+    "success": 70,
+    "skipped": 35,
     "stale-fallback": 1
   },
   "results": [
@@ -605,11 +605,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "sultai-midrange",
-      "path": "latest/radars/modern/sultai-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/sultai-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -794,6 +793,20 @@
       "format": "modern",
       "archetype": "wu",
       "path": "latest/radars/modern/wu.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "wub",
+      "path": "latest/radars/modern/wub.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "wubrg",
+      "path": "latest/radars/modern/wubrg.json"
     },
     {
       "scope": "archetype-radar",

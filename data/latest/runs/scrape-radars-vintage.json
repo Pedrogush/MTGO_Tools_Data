@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-29T07:32:20Z",
+  "generated_at": "2026-11-29T20:35:59Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 13,
     "hard-failure": 10,
-    "success": 22
+    "success": 23
   },
   "results": [
     {
@@ -313,6 +313,13 @@
       "archetype": "underworld-breach",
       "path": "latest/radars/vintage/underworld-breach.json",
       "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "vintage",
+      "archetype": "esper-esper-saga",
+      "path": "latest/radars/vintage/esper-esper-saga.json"
     },
     {
       "scope": "archetype-radar",

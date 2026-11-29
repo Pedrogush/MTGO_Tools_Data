@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-28T20:09:41Z",
+  "generated_at": "2026-11-29T07:32:20Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 13,
     "hard-failure": 10,
-    "success": 23
+    "success": 22
   },
   "results": [
     {
@@ -61,10 +61,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "blue-tinker",
-      "path": "latest/radars/vintage/blue-tinker.json"
+      "path": "latest/radars/vintage/blue-tinker.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -292,11 +293,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "vintage",
       "archetype": "stiflenought",
-      "path": "latest/radars/vintage/stiflenought.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/vintage/stiflenought.json"
     },
     {
       "scope": "archetype-radar",
@@ -313,13 +313,6 @@
       "archetype": "underworld-breach",
       "path": "latest/radars/vintage/underworld-breach.json",
       "message": "No published decks were available for radar generation."
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "vintage",
-      "archetype": "u",
-      "path": "latest/radars/vintage/u.json"
     },
     {
       "scope": "archetype-radar",

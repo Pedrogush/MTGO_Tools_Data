@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-28T20:09:38Z",
+  "generated_at": "2026-11-29T07:32:16Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 51,
-    "success": 31
+    "skipped": 52,
+    "success": 32
   },
   "results": [
     {
@@ -83,11 +83,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "5c-scapeshift",
-      "path": "latest/radars/pioneer/5c-scapeshift.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/5c-scapeshift.json"
     },
     {
       "scope": "archetype-radar",
@@ -168,10 +167,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "dimir-aggro",
-      "path": "latest/radars/pioneer/dimir-aggro.json"
+      "path": "latest/radars/pioneer/dimir-aggro.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -276,10 +276,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "izzet-lessons",
-      "path": "latest/radars/pioneer/izzet-lessons.json"
+      "path": "latest/radars/pioneer/izzet-lessons.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -361,11 +362,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "mono-black-midrange",
-      "path": "latest/radars/pioneer/mono-black-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/mono-black-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -392,10 +392,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "mono-white-humans",
-      "path": "latest/radars/pioneer/mono-white-humans.json"
+      "path": "latest/radars/pioneer/mono-white-humans.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -627,6 +628,20 @@
       "format": "pioneer",
       "archetype": "wr",
       "path": "latest/radars/pioneer/wr.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
+      "archetype": "wu",
+      "path": "latest/radars/pioneer/wu.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
+      "archetype": "wurg",
+      "path": "latest/radars/pioneer/wurg.json"
     },
     {
       "scope": "format-card-pool",

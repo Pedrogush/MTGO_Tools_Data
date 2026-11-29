@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-28T20:09:38Z",
+  "generated_at": "2026-11-29T07:32:25Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 4,
-    "success": 70,
-    "skipped": 35,
-    "stale-fallback": 1
+    "hard-failure": 5,
+    "success": 67,
+    "skipped": 37
   },
   "results": [
     {
@@ -258,7 +257,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "golgari-basking-broodscale-combo",
       "path": "latest/radars/modern/golgari-basking-broodscale-combo.json",
@@ -493,10 +492,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "mono-green-basking-broodscale-combo",
-      "path": "latest/radars/modern/mono-green-basking-broodscale-combo.json"
+      "path": "latest/radars/modern/mono-green-basking-broodscale-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -598,10 +598,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "song-of-creation",
-      "path": "latest/radars/modern/song-of-creation.json"
+      "path": "latest/radars/modern/song-of-creation.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -695,13 +696,6 @@
       "format": "modern",
       "archetype": "g",
       "path": "latest/radars/modern/g.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "jund-saga",
-      "path": "latest/radars/modern/jund-saga.json"
     },
     {
       "scope": "archetype-radar",

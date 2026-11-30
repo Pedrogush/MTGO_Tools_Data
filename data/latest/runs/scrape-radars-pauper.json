@@ -1,23 +1,23 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-29T20:35:57Z",
+  "generated_at": "2026-11-30T08:29:49Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 26,
+    "success": 47,
+    "skipped": 25,
     "hard-failure": 12,
-    "success": 46
+    "stale-fallback": 1
   },
   "results": [
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "4c-affinity",
-      "path": "latest/radars/pauper/4c-affinity.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/4c-affinity.json"
     },
     {
       "scope": "archetype-radar",
@@ -37,11 +37,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "4c-synthesizer",
-      "path": "latest/radars/pauper/4c-synthesizer.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/4c-synthesizer.json"
     },
     {
       "scope": "archetype-radar",
@@ -336,10 +335,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "izzet-terror",
-      "path": "latest/radars/pauper/izzet-terror.json"
+      "path": "latest/radars/pauper/izzet-terror.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -456,10 +456,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "mono-white-heroic",
-      "path": "latest/radars/pauper/mono-white-heroic.json"
+      "path": "latest/radars/pauper/mono-white-heroic.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -580,6 +581,13 @@
       "format": "pauper",
       "archetype": "white-aggro",
       "path": "latest/radars/pauper/white-aggro.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "brg",
+      "path": "latest/radars/pauper/brg.json"
     },
     {
       "scope": "archetype-radar",

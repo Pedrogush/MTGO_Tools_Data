@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-29T20:36:01Z",
+  "generated_at": "2026-11-30T08:29:39Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 5,
-    "success": 74,
-    "skipped": 32
+    "success": 72,
+    "skipped": 34,
+    "stale-fallback": 1
   },
   "results": [
     {
@@ -183,10 +184,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "dimir-reanimator",
-      "path": "latest/radars/modern/dimir-reanimator.json"
+      "path": "latest/radars/modern/dimir-reanimator.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -241,10 +243,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "esper-reanimator",
-      "path": "latest/radars/modern/esper-reanimator.json"
+      "path": "latest/radars/modern/esper-reanimator.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -466,10 +469,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "modern",
       "archetype": "miracles",
-      "path": "latest/radars/modern/miracles.json"
+      "path": "latest/radars/modern/miracles.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -656,6 +660,13 @@
       "format": "modern",
       "archetype": "4c-omnath",
       "path": "latest/radars/modern/4c-omnath.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "4c-thud",
+      "path": "latest/radars/modern/4c-thud.json"
     },
     {
       "scope": "archetype-radar",

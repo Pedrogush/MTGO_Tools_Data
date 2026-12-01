@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-30T08:29:45Z",
+  "generated_at": "2026-12-01T02:13:52Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 30,
-    "success": 49,
-    "skipped": 66
+    "hard-failure": 28,
+    "success": 46,
+    "skipped": 68,
+    "stale-fallback": 2
   },
   "results": [
     {
@@ -393,18 +394,18 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "golgari-landfall",
-      "path": "latest/radars/standard/golgari-landfall.json"
+      "path": "latest/radars/standard/golgari-landfall.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "golgari-midrange",
-      "path": "latest/radars/standard/golgari-midrange.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/golgari-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -533,10 +534,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "izzet-maestro",
-      "path": "latest/radars/standard/izzet-maestro.json"
+      "path": "latest/radars/standard/izzet-maestro.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -577,11 +579,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "jeskai-control",
-      "path": "latest/radars/standard/jeskai-control.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/jeskai-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -608,10 +609,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "jund-delirium",
-      "path": "latest/radars/standard/jund-delirium.json"
+      "path": "latest/radars/standard/jund-delirium.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -895,10 +897,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "selesnya-ouroboroid",
-      "path": "latest/radars/standard/selesnya-ouroboroid.json"
+      "path": "latest/radars/standard/selesnya-ouroboroid.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1037,13 +1040,6 @@
       "format": "standard",
       "archetype": "abzan-yuna",
       "path": "latest/radars/standard/abzan-yuna.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "bg",
-      "path": "latest/radars/standard/bg.json"
     },
     {
       "scope": "archetype-radar",

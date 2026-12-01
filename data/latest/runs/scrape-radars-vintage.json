@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-30T08:29:47Z",
+  "generated_at": "2026-12-01T02:13:48Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 14,
-    "hard-failure": 10,
-    "success": 20,
-    "stale-fallback": 1
+    "hard-failure": 11,
+    "success": 20
   },
   "results": [
     {
@@ -281,7 +280,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "vintage",
       "archetype": "scam",
       "path": "latest/radars/vintage/scam.json",

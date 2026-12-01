@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-11-30T08:29:58Z",
+  "generated_at": "2026-12-01T02:13:52Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 25,
+    "skipped": 24,
     "success": 72,
     "hard-failure": 3
   },
@@ -87,10 +87,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "beanstalk-control-yorion",
-      "path": "latest/radars/legacy/beanstalk-control-yorion.json"
+      "path": "latest/radars/legacy/beanstalk-control-yorion.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -431,19 +432,17 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "naya-initiative",
-      "path": "latest/radars/legacy/naya-initiative.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/naya-initiative.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "necrodominance-combo",
-      "path": "latest/radars/legacy/necrodominance-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/necrodominance-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -610,13 +609,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "bant-depths",
-      "path": "latest/radars/legacy/bant-depths.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "bg",
       "path": "latest/radars/legacy/bg.json"
     },
@@ -626,13 +618,6 @@
       "format": "legacy",
       "archetype": "dimir-delver",
       "path": "latest/radars/legacy/dimir-delver.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "esper-tempo",
-      "path": "latest/radars/legacy/esper-tempo.json"
     },
     {
       "scope": "archetype-radar",
@@ -682,6 +667,13 @@
       "format": "legacy",
       "archetype": "ubrg",
       "path": "latest/radars/legacy/ubrg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "wbg",
+      "path": "latest/radars/legacy/wbg.json"
     },
     {
       "scope": "archetype-radar",

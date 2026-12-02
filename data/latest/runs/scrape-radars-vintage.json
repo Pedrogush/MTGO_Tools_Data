@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-01T02:13:48Z",
+  "generated_at": "2026-12-02T02:41:03Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 14,
+    "skipped": 13,
     "hard-failure": 11,
-    "success": 20
+    "success": 21
   },
   "results": [
     {
@@ -69,11 +69,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "vintage",
       "archetype": "counter-vine",
-      "path": "latest/radars/vintage/counter-vine.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/vintage/counter-vine.json"
     },
     {
       "scope": "archetype-radar",

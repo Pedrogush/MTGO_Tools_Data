@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-01T02:13:52Z",
+  "generated_at": "2026-12-02T02:40:58Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 28,
-    "success": 46,
-    "skipped": 68,
-    "stale-fallback": 2
+    "hard-failure": 31,
+    "success": 42,
+    "skipped": 69
   },
   "results": [
     {
@@ -271,10 +270,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "boros-momo",
-      "path": "latest/radars/standard/boros-momo.json"
+      "path": "latest/radars/standard/boros-momo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -534,7 +534,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "izzet-maestro",
       "path": "latest/radars/standard/izzet-maestro.json",
@@ -897,7 +897,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "selesnya-ouroboroid",
       "path": "latest/radars/standard/selesnya-ouroboroid.json",
@@ -937,10 +937,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "sultai-control",
-      "path": "latest/radars/standard/sultai-control.json"
+      "path": "latest/radars/standard/sultai-control.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1038,13 +1039,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
-      "archetype": "abzan-yuna",
-      "path": "latest/radars/standard/abzan-yuna.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
       "archetype": "esper-graveyard",
       "path": "latest/radars/standard/esper-graveyard.json"
     },
@@ -1082,13 +1076,6 @@
       "format": "standard",
       "archetype": "ur",
       "path": "latest/radars/standard/ur.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "wbr",
-      "path": "latest/radars/standard/wbr.json"
     },
     {
       "scope": "archetype-radar",

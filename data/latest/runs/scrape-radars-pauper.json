@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-01T02:13:45Z",
+  "generated_at": "2026-12-02T02:41:05Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "success": 45,
-    "skipped": 26,
-    "hard-failure": 13
+    "skipped": 25,
+    "hard-failure": 14
   },
   "results": [
     {
@@ -91,11 +91,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "black-sacrifice",
-      "path": "latest/radars/pauper/black-sacrifice.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/black-sacrifice.json"
     },
     {
       "scope": "archetype-radar",
@@ -144,10 +143,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "cycle-storm",
-      "path": "latest/radars/pauper/cycle-storm.json"
+      "path": "latest/radars/pauper/cycle-storm.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -326,11 +326,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "izzet-faeries",
-      "path": "latest/radars/pauper/izzet-faeries.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/izzet-faeries.json"
     },
     {
       "scope": "archetype-radar",
@@ -525,10 +524,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "snacker-gates",
-      "path": "latest/radars/pauper/snacker-gates.json"
+      "path": "latest/radars/pauper/snacker-gates.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",

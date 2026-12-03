@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-02T02:41:03Z",
+  "generated_at": "2026-12-03T07:30:22Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 13,
+    "skipped": 14,
     "hard-failure": 11,
-    "success": 21
+    "success": 20
   },
   "results": [
     {
@@ -249,10 +249,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "paradoxical-outcome",
-      "path": "latest/radars/vintage/paradoxical-outcome.json"
+      "path": "latest/radars/vintage/paradoxical-outcome.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",

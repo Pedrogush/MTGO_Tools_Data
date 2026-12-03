@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-02T02:40:58Z",
+  "generated_at": "2026-12-03T07:30:33Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 31,
-    "success": 42,
-    "skipped": 69
+    "success": 40,
+    "skipped": 70
   },
   "results": [
     {
@@ -75,10 +75,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "5c-elementals",
-      "path": "latest/radars/standard/5c-elementals.json"
+      "path": "latest/radars/standard/5c-elementals.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -394,11 +395,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "golgari-landfall",
-      "path": "latest/radars/standard/golgari-landfall.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/golgari-landfall.json"
     },
     {
       "scope": "archetype-radar",
@@ -519,10 +519,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "izzet-leyline-aggro",
-      "path": "latest/radars/standard/izzet-leyline-aggro.json"
+      "path": "latest/radars/standard/izzet-leyline-aggro.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -882,10 +883,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "selesnya-landfall",
-      "path": "latest/radars/standard/selesnya-landfall.json"
+      "path": "latest/radars/standard/selesnya-landfall.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -983,11 +985,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "temur-kona",
-      "path": "latest/radars/standard/temur-kona.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/temur-kona.json"
     },
     {
       "scope": "archetype-radar",
@@ -1034,13 +1035,6 @@
       "format": "standard",
       "archetype": "4c-sacrifice",
       "path": "latest/radars/standard/4c-sacrifice.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "esper-graveyard",
-      "path": "latest/radars/standard/esper-graveyard.json"
     },
     {
       "scope": "archetype-radar",

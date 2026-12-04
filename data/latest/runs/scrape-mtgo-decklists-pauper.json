@@ -1,21 +1,35 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-03T07:29:40Z",
+  "generated_at": "2026-12-04T07:58:16Z",
   "command": "scrape-mtgo-decklists-pauper",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
+    "skipped": 1,
     "success": 2,
-    "cached": 12
+    "cached": 11
   },
   "results": [
     {
       "scope": "mtgo-event",
+      "status": "skipped",
+      "format": "pauper",
+      "message": "https://api.videreproject.com/decks?event_id=12860515: Event returned no decklists."
+    },
+    {
+      "scope": "mtgo-event",
       "status": "success",
       "format": "pauper",
-      "path": "archive/mtgo-decklists/pauper/n535646144.json",
+      "path": "archive/mtgo-decklists/pauper/n697766949.json",
       "message": "Cached 13/13 decks."
+    },
+    {
+      "scope": "mtgo-event",
+      "status": "cached",
+      "format": "pauper",
+      "path": "archive/mtgo-decklists/pauper/n535646144.json",
+      "message": "Loaded 13 decks from archive."
     },
     {
       "scope": "mtgo-event",
@@ -86,20 +100,6 @@
       "format": "pauper",
       "path": "archive/mtgo-decklists/pauper/n2092555624.json",
       "message": "Loaded 22 decks from archive."
-    },
-    {
-      "scope": "mtgo-event",
-      "status": "cached",
-      "format": "pauper",
-      "path": "archive/mtgo-decklists/pauper/12859855.json",
-      "message": "Loaded 32 decks from archive."
-    },
-    {
-      "scope": "mtgo-event",
-      "status": "cached",
-      "format": "pauper",
-      "path": "archive/mtgo-decklists/pauper/n209660735.json",
-      "message": "Loaded 16 decks from archive."
     },
     {
       "scope": "mtgo-decklists",

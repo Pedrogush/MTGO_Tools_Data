@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-03T07:30:33Z",
+  "generated_at": "2026-12-04T07:59:05Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 31,
-    "success": 40,
-    "skipped": 70
+    "hard-failure": 30,
+    "success": 45,
+    "skipped": 68
   },
   "results": [
     {
@@ -28,11 +28,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "4c-kona",
-      "path": "latest/radars/standard/4c-kona.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/4c-kona.json"
     },
     {
       "scope": "archetype-radar",
@@ -279,11 +278,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "boros-tokens",
-      "path": "latest/radars/standard/boros-tokens.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/boros-tokens.json"
     },
     {
       "scope": "archetype-radar",
@@ -302,10 +300,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "dimir-excruciator",
-      "path": "latest/radars/standard/dimir-excruciator.json"
+      "path": "latest/radars/standard/dimir-excruciator.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -433,10 +432,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "grixis-reanimator",
-      "path": "latest/radars/standard/grixis-reanimator.json"
+      "path": "latest/radars/standard/grixis-reanimator.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -519,27 +519,24 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "izzet-leyline-aggro",
-      "path": "latest/radars/standard/izzet-leyline-aggro.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/izzet-leyline-aggro.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "izzet-looting",
-      "path": "latest/radars/standard/izzet-looting.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/izzet-looting.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "izzet-maestro",
-      "path": "latest/radars/standard/izzet-maestro.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/izzet-maestro.json"
     },
     {
       "scope": "archetype-radar",
@@ -603,10 +600,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "jeskai-momo",
-      "path": "latest/radars/standard/jeskai-momo.json"
+      "path": "latest/radars/standard/jeskai-momo.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -836,11 +834,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "rakdos-lizards",
-      "path": "latest/radars/standard/rakdos-lizards.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/rakdos-lizards.json"
     },
     {
       "scope": "archetype-radar",
@@ -1047,6 +1044,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
+      "archetype": "grixis-mission",
+      "path": "latest/radars/standard/grixis-mission.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
       "archetype": "izzet-mission",
       "path": "latest/radars/standard/izzet-mission.json"
     },
@@ -1084,6 +1088,13 @@
       "format": "standard",
       "archetype": "wr",
       "path": "latest/radars/standard/wr.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "wrg",
+      "path": "latest/radars/standard/wrg.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-03T07:30:24Z",
+  "generated_at": "2026-12-04T07:59:02Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 41,
-    "success": 51
+    "success": 53
   },
   "results": [
     {
@@ -103,10 +103,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "azorius-flash",
-      "path": "latest/radars/pioneer/azorius-flash.json"
+      "path": "latest/radars/pioneer/azorius-flash.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -368,11 +369,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "mono-red-aggro",
-      "path": "latest/radars/pioneer/mono-red-aggro.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/mono-red-aggro.json"
     },
     {
       "scope": "archetype-radar",
@@ -601,6 +601,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
+      "archetype": "grixis-transmogrify",
+      "path": "latest/radars/pioneer/grixis-transmogrify.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
       "archetype": "jund-midrange",
       "path": "latest/radars/pioneer/jund-midrange.json"
     },
@@ -673,6 +680,13 @@
       "format": "pioneer",
       "archetype": "wubg",
       "path": "latest/radars/pioneer/wubg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
+      "archetype": "wubr",
+      "path": "latest/radars/pioneer/wubr.json"
     },
     {
       "scope": "archetype-radar",

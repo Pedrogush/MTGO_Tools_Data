@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-03T07:30:25Z",
+  "generated_at": "2026-12-04T07:59:15Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 45,
+    "success": 44,
     "skipped": 26,
     "hard-failure": 13
   },
@@ -380,10 +380,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "jund-wildfire",
-      "path": "latest/radars/pauper/jund-wildfire.json"
+      "path": "latest/radars/pauper/jund-wildfire.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -569,11 +570,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "walls-combo",
-      "path": "latest/radars/pauper/walls-combo.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/walls-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -602,13 +602,6 @@
       "format": "pauper",
       "archetype": "ub",
       "path": "latest/radars/pauper/ub.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "pauper",
-      "archetype": "ubr",
-      "path": "latest/radars/pauper/ubr.json"
     },
     {
       "scope": "archetype-radar",

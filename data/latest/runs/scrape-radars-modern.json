@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-03T07:30:21Z",
+  "generated_at": "2026-12-04T07:58:59Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 6,
-    "skipped": 37,
-    "success": 69
+    "success": 73,
+    "skipped": 35
   },
   "results": [
     {
@@ -21,11 +21,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "4c-hollowone",
-      "path": "latest/radars/modern/4c-hollowone.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/4c-hollowone.json"
     },
     {
       "scope": "archetype-radar",
@@ -283,11 +282,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "grixis-midrange",
-      "path": "latest/radars/modern/grixis-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/grixis-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -351,10 +349,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "izzet-murktide",
-      "path": "latest/radars/modern/izzet-murktide.json"
+      "path": "latest/radars/modern/izzet-murktide.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -501,11 +500,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "mono-green-eldrazi",
-      "path": "latest/radars/modern/mono-green-eldrazi.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/mono-green-eldrazi.json"
     },
     {
       "scope": "archetype-radar",
@@ -744,6 +742,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
+      "archetype": "rakdos-burn",
+      "path": "latest/radars/modern/rakdos-burn.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
       "archetype": "rg",
       "path": "latest/radars/modern/rg.json"
     },
@@ -760,6 +765,13 @@
       "format": "modern",
       "archetype": "ubg",
       "path": "latest/radars/modern/ubg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "ubr",
+      "path": "latest/radars/modern/ubr.json"
     },
     {
       "scope": "archetype-radar",

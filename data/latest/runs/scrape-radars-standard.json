@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-04T20:54:54Z",
+  "generated_at": "2026-12-05T07:53:11Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 30,
+    "hard-failure": 29,
     "success": 45,
-    "skipped": 68
+    "skipped": 68,
+    "stale-fallback": 1
   },
   "results": [
     {
@@ -232,10 +233,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "boros-dragons",
-      "path": "latest/radars/standard/boros-dragons.json"
+      "path": "latest/radars/standard/boros-dragons.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -600,11 +602,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "jeskai-momo",
-      "path": "latest/radars/standard/jeskai-momo.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/jeskai-momo.json"
     },
     {
       "scope": "archetype-radar",
@@ -1086,15 +1087,15 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
-      "archetype": "wr",
-      "path": "latest/radars/standard/wr.json"
+      "archetype": "wrg",
+      "path": "latest/radars/standard/wrg.json"
     },
     {
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
-      "archetype": "wrg",
-      "path": "latest/radars/standard/wrg.json"
+      "archetype": "wub",
+      "path": "latest/radars/standard/wub.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-05T20:33:58Z",
+  "generated_at": "2026-12-06T07:40:16Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 13,
+    "skipped": 12,
     "hard-failure": 11,
-    "success": 21
+    "success": 23
   },
   "results": [
     {
@@ -29,11 +29,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "vintage",
       "archetype": "azorius-initiative",
-      "path": "latest/radars/vintage/azorius-initiative.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/vintage/azorius-initiative.json"
     },
     {
       "scope": "archetype-radar",
@@ -335,6 +334,13 @@
       "format": "vintage",
       "archetype": "wu",
       "path": "latest/radars/vintage/wu.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "vintage",
+      "archetype": "wub",
+      "path": "latest/radars/vintage/wub.json"
     },
     {
       "scope": "archetype-radar",

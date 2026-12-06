@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-05T20:33:58Z",
+  "generated_at": "2026-12-06T07:40:11Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 6,
-    "success": 66,
-    "skipped": 36,
-    "stale-fallback": 2
+    "hard-failure": 7,
+    "success": 69,
+    "skipped": 33
   },
   "results": [
     {
@@ -156,11 +155,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "modern",
       "archetype": "death-s-shadow",
-      "path": "latest/radars/modern/death-s-shadow.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/modern/death-s-shadow.json"
     },
     {
       "scope": "archetype-radar",
@@ -312,11 +310,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "hammer-time",
-      "path": "latest/radars/modern/hammer-time.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/hammer-time.json"
     },
     {
       "scope": "archetype-radar",
@@ -411,15 +408,14 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "jeskai-prowess",
-      "path": "latest/radars/modern/jeskai-prowess.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/jeskai-prowess.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "kethis-combo",
       "path": "latest/radars/modern/kethis-combo.json",
@@ -427,7 +423,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "lantern",
       "path": "latest/radars/modern/lantern.json",
@@ -465,11 +461,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "mill",
-      "path": "latest/radars/modern/mill.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/mill.json"
     },
     {
       "scope": "archetype-radar",
@@ -518,10 +513,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "mono-red-burn",
-      "path": "latest/radars/modern/mono-red-burn.json"
+      "path": "latest/radars/modern/mono-red-burn.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -578,11 +574,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "sam-combo",
-      "path": "latest/radars/modern/sam-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/sam-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -657,13 +652,6 @@
       "format": "modern",
       "archetype": "yawgmoth",
       "path": "latest/radars/modern/yawgmoth.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "4c-omnath",
-      "path": "latest/radars/modern/4c-omnath.json"
     },
     {
       "scope": "archetype-radar",

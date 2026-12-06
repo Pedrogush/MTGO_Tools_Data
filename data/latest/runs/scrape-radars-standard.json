@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-06T07:40:11Z",
+  "generated_at": "2026-12-06T20:35:56Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 30,
+    "hard-failure": 31,
     "success": 46,
-    "skipped": 66,
-    "stale-fallback": 1
+    "skipped": 66
   },
   "results": [
     {
@@ -1004,7 +1003,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "standard",
       "archetype": "temur-prowess",
       "path": "latest/radars/standard/temur-prowess.json",

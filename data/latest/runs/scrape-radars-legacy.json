@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-06T07:40:13Z",
+  "generated_at": "2026-12-06T20:35:51Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 26,
-    "success": 64,
-    "stale-fallback": 2,
-    "hard-failure": 5
+    "skipped": 22,
+    "success": 70,
+    "hard-failure": 7
   },
   "results": [
     {
@@ -51,7 +50,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "legacy",
       "archetype": "azorius-stoneblade",
       "path": "latest/radars/legacy/azorius-stoneblade.json",
@@ -163,11 +162,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "creative-technique",
-      "path": "latest/radars/legacy/creative-technique.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/creative-technique.json"
     },
     {
       "scope": "archetype-radar",
@@ -268,11 +266,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "green-cloudpost",
-      "path": "latest/radars/legacy/green-cloudpost.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/green-cloudpost.json"
     },
     {
       "scope": "archetype-radar",
@@ -372,11 +369,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "loam-pox",
-      "path": "latest/radars/legacy/loam-pox.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/loam-pox.json"
     },
     {
       "scope": "archetype-radar",
@@ -402,7 +398,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "legacy",
       "archetype": "mono-black-midrange",
       "path": "latest/radars/legacy/mono-black-midrange.json",
@@ -563,11 +559,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "sultai-depths",
-      "path": "latest/radars/legacy/sultai-depths.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/sultai-depths.json"
     },
     {
       "scope": "archetype-radar",
@@ -665,6 +660,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
+      "archetype": "ubg",
+      "path": "latest/radars/legacy/ubg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
       "archetype": "ur",
       "path": "latest/radars/legacy/ur.json"
     },
@@ -681,6 +683,13 @@
       "format": "legacy",
       "archetype": "wbg",
       "path": "latest/radars/legacy/wbg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "wbrg",
+      "path": "latest/radars/legacy/wbrg.json"
     },
     {
       "scope": "archetype-radar",

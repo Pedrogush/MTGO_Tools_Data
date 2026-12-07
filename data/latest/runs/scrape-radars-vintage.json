@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-06T20:35:56Z",
+  "generated_at": "2026-12-07T08:20:50Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 10,
+    "skipped": 12,
     "hard-failure": 11,
-    "success": 25
+    "success": 22
   },
   "results": [
     {
@@ -178,10 +178,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "lurrus-drs",
-      "path": "latest/radars/vintage/lurrus-drs.json"
+      "path": "latest/radars/vintage/lurrus-drs.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -284,10 +285,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "sphere-shops",
-      "path": "latest/radars/vintage/sphere-shops.json"
+      "path": "latest/radars/vintage/sphere-shops.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -318,13 +320,6 @@
       "format": "vintage",
       "archetype": "azorius-tinker",
       "path": "latest/radars/vintage/azorius-tinker.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "vintage",
-      "archetype": "ubg",
-      "path": "latest/radars/vintage/ubg.json"
     },
     {
       "scope": "archetype-radar",

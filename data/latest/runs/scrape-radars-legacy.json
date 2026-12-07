@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-06T20:35:51Z",
+  "generated_at": "2026-12-07T08:20:52Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 22,
-    "success": 70,
-    "hard-failure": 7
+    "skipped": 25,
+    "success": 66,
+    "hard-failure": 7,
+    "stale-fallback": 1
   },
   "results": [
     {
@@ -65,11 +66,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "bant-control",
-      "path": "latest/radars/legacy/bant-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/bant-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -95,10 +95,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "legacy",
       "archetype": "beseech-storm",
-      "path": "latest/radars/legacy/beseech-storm.json"
+      "path": "latest/radars/legacy/beseech-storm.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -155,10 +156,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "cradle-control",
-      "path": "latest/radars/legacy/cradle-control.json"
+      "path": "latest/radars/legacy/cradle-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -297,10 +299,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "high-tide",
-      "path": "latest/radars/legacy/high-tide.json"
+      "path": "latest/radars/legacy/high-tide.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -348,10 +351,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "jund",
-      "path": "latest/radars/legacy/jund.json"
+      "path": "latest/radars/legacy/jund.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -515,10 +519,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "saga-storm",
-      "path": "latest/radars/legacy/saga-storm.json"
+      "path": "latest/radars/legacy/saga-storm.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -543,11 +548,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "stiflenought",
-      "path": "latest/radars/legacy/stiflenought.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/stiflenought.json"
     },
     {
       "scope": "archetype-radar",
@@ -581,10 +585,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "the-epic-gamble",
-      "path": "latest/radars/legacy/the-epic-gamble.json"
+      "path": "latest/radars/legacy/the-epic-gamble.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -674,6 +679,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
+      "archetype": "urg",
+      "path": "latest/radars/legacy/urg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
       "archetype": "w",
       "path": "latest/radars/legacy/w.json"
     },
@@ -704,13 +716,6 @@
       "format": "legacy",
       "archetype": "wub",
       "path": "latest/radars/legacy/wub.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "wug",
-      "path": "latest/radars/legacy/wug.json"
     },
     {
       "scope": "archetype-radar",

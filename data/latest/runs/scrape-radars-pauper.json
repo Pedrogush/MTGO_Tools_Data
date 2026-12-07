@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-06T20:35:58Z",
+  "generated_at": "2026-12-07T08:20:50Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 44,
-    "skipped": 26,
-    "hard-failure": 12
+    "success": 41,
+    "skipped": 28,
+    "hard-failure": 11,
+    "stale-fallback": 2
   },
   "results": [
     {
@@ -36,10 +37,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "4c-synthesizer",
-      "path": "latest/radars/pauper/4c-synthesizer.json"
+      "path": "latest/radars/pauper/4c-synthesizer.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -187,10 +189,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "dredge",
-      "path": "latest/radars/pauper/dredge.json"
+      "path": "latest/radars/pauper/dredge.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -281,10 +284,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "grixis-faeries",
-      "path": "latest/radars/pauper/grixis-faeries.json"
+      "path": "latest/radars/pauper/grixis-faeries.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -296,11 +300,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "gruul-ramp",
-      "path": "latest/radars/pauper/gruul-ramp.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/gruul-ramp.json"
     },
     {
       "scope": "archetype-radar",
@@ -420,10 +423,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "mono-blue-faeries",
-      "path": "latest/radars/pauper/mono-blue-faeries.json"
+      "path": "latest/radars/pauper/mono-blue-faeries.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",

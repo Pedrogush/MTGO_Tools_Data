@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-08T02:06:10Z",
+  "generated_at": "2026-12-08T18:34:37Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 41,
+    "success": 42,
     "skipped": 28,
     "hard-failure": 13
   },
@@ -604,6 +604,13 @@
       "format": "pauper",
       "archetype": "ub",
       "path": "latest/radars/pauper/ub.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "ur",
+      "path": "latest/radars/pauper/ur.json"
     },
     {
       "scope": "archetype-radar",

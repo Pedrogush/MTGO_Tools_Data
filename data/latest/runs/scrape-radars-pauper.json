@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-08T18:34:37Z",
+  "generated_at": "2026-12-09T11:33:29Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "success": 42,
-    "skipped": 28,
-    "hard-failure": 13
+    "skipped": 37,
+    "hard-failure": 7,
+    "stale-fallback": 2
   },
   "results": [
     {
@@ -52,11 +53,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "azorius-affinity",
       "path": "latest/radars/pauper/azorius-affinity.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -91,10 +92,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "black-sacrifice",
-      "path": "latest/radars/pauper/black-sacrifice.json"
+      "path": "latest/radars/pauper/black-sacrifice.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -180,19 +182,18 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "dimir-terror",
       "path": "latest/radars/pauper/dimir-terror.json",
-      "message": "No published decks were available for radar generation."
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "dredge",
-      "path": "latest/radars/pauper/dredge.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/dredge.json"
     },
     {
       "scope": "archetype-radar",
@@ -240,11 +241,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "food-gardens",
-      "path": "latest/radars/pauper/food-gardens.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/food-gardens.json"
     },
     {
       "scope": "archetype-radar",
@@ -270,6 +270,14 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "pauper",
+      "archetype": "golgari-pestilence",
+      "path": "latest/radars/pauper/golgari-pestilence.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
       "status": "success",
       "format": "pauper",
       "archetype": "grixis-affinity",
@@ -292,11 +300,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "gruul-ponza",
       "path": "latest/radars/pauper/gruul-ponza.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -307,11 +315,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "infect",
       "path": "latest/radars/pauper/infect.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -337,11 +345,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "izzet-terror",
       "path": "latest/radars/pauper/izzet-terror.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -401,8 +409,24 @@
       "scope": "archetype-radar",
       "status": "skipped",
       "format": "pauper",
+      "archetype": "mardu-ephemerate",
+      "path": "latest/radars/pauper/mardu-ephemerate.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "pauper",
       "archetype": "mardu-synthesizer",
       "path": "latest/radars/pauper/mardu-synthesizer.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "pauper",
+      "archetype": "mono-black-pestilence",
+      "path": "latest/radars/pauper/mono-black-pestilence.json",
       "message": "No published decks were available for radar generation."
     },
     {
@@ -423,11 +447,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "mono-blue-faeries",
       "path": "latest/radars/pauper/mono-blue-faeries.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -438,11 +462,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "mono-red-pingers",
       "path": "latest/radars/pauper/mono-red-pingers.json",
-      "message": "No published decks were available for radar generation."
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -453,10 +477,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "mono-white-aggro",
-      "path": "latest/radars/pauper/mono-white-aggro.json"
+      "path": "latest/radars/pauper/mono-white-aggro.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -514,6 +539,14 @@
       "scope": "archetype-radar",
       "status": "skipped",
       "format": "pauper",
+      "archetype": "selesnya-ephemerate",
+      "path": "latest/radars/pauper/selesnya-ephemerate.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "pauper",
       "archetype": "selesnya-gates",
       "path": "latest/radars/pauper/selesnya-gates.json",
       "message": "No published decks were available for radar generation."
@@ -546,6 +579,14 @@
       "format": "pauper",
       "archetype": "storm",
       "path": "latest/radars/pauper/storm.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "pauper",
+      "archetype": "sultai-control",
+      "path": "latest/radars/pauper/sultai-control.json",
       "message": "No published decks were available for radar generation."
     },
     {

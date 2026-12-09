@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-08T18:34:34Z",
+  "generated_at": "2026-12-09T11:33:28Z",
   "command": "scrape-radars-vintage",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 12,
-    "hard-failure": 11,
-    "success": 23
+    "skipped": 15,
+    "hard-failure": 8,
+    "success": 24
   },
   "results": [
     {
@@ -104,11 +104,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "eldrazi",
       "path": "latest/radars/vintage/eldrazi.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -126,11 +126,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "fastbond-lands",
       "path": "latest/radars/vintage/fastbond-lands.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -277,11 +277,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "scam",
       "path": "latest/radars/vintage/scam.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -341,6 +341,13 @@
       "format": "vintage",
       "archetype": "wub",
       "path": "latest/radars/vintage/wub.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "vintage",
+      "archetype": "wubr",
+      "path": "latest/radars/vintage/wubr.json"
     },
     {
       "scope": "archetype-radar",

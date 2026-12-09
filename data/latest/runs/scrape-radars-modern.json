@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-08T18:34:39Z",
+  "generated_at": "2026-12-09T11:33:33Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 6,
     "success": 78,
-    "skipped": 29
+    "skipped": 33
   },
   "results": [
     {
@@ -28,11 +28,17 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "4c-midrange",
-      "path": "latest/radars/modern/4c-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/4c-midrange.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "4c-thud",
+      "path": "latest/radars/modern/4c-thud.json"
     },
     {
       "scope": "archetype-radar",
@@ -254,6 +260,13 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "glimpse-combo",
+      "path": "latest/radars/modern/glimpse-combo.json"
+    },
+    {
+      "scope": "archetype-radar",
       "status": "hard-failure",
       "format": "modern",
       "archetype": "golgari-basking-broodscale-combo",
@@ -310,6 +323,14 @@
       "format": "modern",
       "archetype": "hammer-time",
       "path": "latest/radars/modern/hammer-time.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "modern",
+      "archetype": "hardened-scales",
+      "path": "latest/radars/modern/hardened-scales.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -411,6 +432,22 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "modern",
+      "archetype": "jund-thud",
+      "path": "latest/radars/modern/jund-thud.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "modern",
+      "archetype": "jund",
+      "path": "latest/radars/modern/jund.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
       "status": "hard-failure",
       "format": "modern",
       "archetype": "kethis-combo",
@@ -463,10 +500,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "miracles",
-      "path": "latest/radars/modern/miracles.json"
+      "path": "latest/radars/modern/miracles.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -523,6 +561,13 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "orzhov-blink",
+      "path": "latest/radars/modern/orzhov-blink.json"
+    },
+    {
+      "scope": "archetype-radar",
       "status": "skipped",
       "format": "modern",
       "archetype": "orzhov-genericblink",
@@ -531,11 +576,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "orzhov-midrange",
-      "path": "latest/radars/modern/orzhov-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/orzhov-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -566,6 +610,14 @@
       "format": "modern",
       "archetype": "ruby-storm",
       "path": "latest/radars/modern/ruby-storm.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "modern",
+      "archetype": "saheeli-combo",
+      "path": "latest/radars/modern/saheeli-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -600,10 +652,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "sultai-midrange",
-      "path": "latest/radars/modern/sultai-midrange.json"
+      "path": "latest/radars/modern/sultai-midrange.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -652,13 +705,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "4c-thud",
-      "path": "latest/radars/modern/4c-thud.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "bg",
       "path": "latest/radars/modern/bg.json"
     },
@@ -680,15 +726,8 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "glimpse-combo",
-      "path": "latest/radars/modern/glimpse-combo.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "hardened-scales",
-      "path": "latest/radars/modern/hardened-scales.json"
+      "archetype": "esper-control",
+      "path": "latest/radars/modern/esper-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -701,22 +740,8 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "izzet-control",
-      "path": "latest/radars/modern/izzet-control.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "mardu-blink",
       "path": "latest/radars/modern/mardu-blink.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "orzhov-blink",
-      "path": "latest/radars/modern/orzhov-blink.json"
     },
     {
       "scope": "archetype-radar",
@@ -738,6 +763,13 @@
       "format": "modern",
       "archetype": "rg",
       "path": "latest/radars/modern/rg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "sultai-reanimator",
+      "path": "latest/radars/modern/sultai-reanimator.json"
     },
     {
       "scope": "archetype-radar",

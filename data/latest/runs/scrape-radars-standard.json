@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-08T18:34:43Z",
+  "generated_at": "2026-12-09T11:33:32Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 29,
-    "success": 50,
-    "skipped": 65
+    "hard-failure": 21,
+    "success": 48,
+    "skipped": 79
   },
   "results": [
     {
@@ -45,6 +45,22 @@
       "scope": "archetype-radar",
       "status": "skipped",
       "format": "standard",
+      "archetype": "4c-manufacturing",
+      "path": "latest/radars/standard/4c-manufacturing.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "4c-mission",
+      "path": "latest/radars/standard/4c-mission.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
       "archetype": "4c-omniscience",
       "path": "latest/radars/standard/4c-omniscience.json",
       "message": "No published decks were available for radar generation."
@@ -63,6 +79,13 @@
       "format": "standard",
       "archetype": "4c-reanimator",
       "path": "latest/radars/standard/4c-reanimator.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "4c-sacrifice",
+      "path": "latest/radars/standard/4c-sacrifice.json"
     },
     {
       "scope": "archetype-radar",
@@ -216,6 +239,14 @@
       "scope": "archetype-radar",
       "status": "skipped",
       "format": "standard",
+      "archetype": "boros-artifacts",
+      "path": "latest/radars/standard/boros-artifacts.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
       "archetype": "boros-burn",
       "path": "latest/radars/standard/boros-burn.json",
       "message": "No published decks were available for radar generation."
@@ -230,11 +261,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "boros-dragons",
       "path": "latest/radars/standard/boros-dragons.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -298,11 +329,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "dimir-excruciator",
       "path": "latest/radars/standard/dimir-excruciator.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -310,6 +341,14 @@
       "format": "standard",
       "archetype": "dimir-faeries",
       "path": "latest/radars/standard/dimir-faeries.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "dimir-graveyard",
+      "path": "latest/radars/standard/dimir-graveyard.json",
       "message": "No published decks were available for radar generation."
     },
     {
@@ -414,11 +453,25 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "grixis-control",
+      "path": "latest/radars/standard/grixis-control.json"
+    },
+    {
+      "scope": "archetype-radar",
       "status": "skipped",
       "format": "standard",
       "archetype": "grixis-discard",
       "path": "latest/radars/standard/grixis-discard.json",
       "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "grixis-mission",
+      "path": "latest/radars/standard/grixis-mission.json"
     },
     {
       "scope": "archetype-radar",
@@ -539,16 +592,23 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
+      "archetype": "izzet-mission",
+      "path": "latest/radars/standard/izzet-mission.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
       "archetype": "izzet-prowess",
       "path": "latest/radars/standard/izzet-prowess.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "izzet-self-bounce",
       "path": "latest/radars/standard/izzet-self-bounce.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -593,6 +653,14 @@
       "format": "standard",
       "archetype": "jeskai-equipments",
       "path": "latest/radars/standard/jeskai-equipments.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "jeskai-mission",
+      "path": "latest/radars/standard/jeskai-mission.json",
       "message": "No published decks were available for radar generation."
     },
     {
@@ -761,6 +829,14 @@
       "scope": "archetype-radar",
       "status": "skipped",
       "format": "standard",
+      "archetype": "mono-white-token-control",
+      "path": "latest/radars/standard/mono-white-token-control.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
       "archetype": "naya-aggro",
       "path": "latest/radars/standard/naya-aggro.json",
       "message": "No published decks were available for radar generation."
@@ -859,11 +935,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "selesnya-gearhulk",
       "path": "latest/radars/standard/selesnya-gearhulk.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -875,11 +951,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "selesnya-landfall",
       "path": "latest/radars/standard/selesnya-landfall.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -891,11 +967,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "selesnya-ouroboroid",
       "path": "latest/radars/standard/selesnya-ouroboroid.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -931,11 +1007,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "sultai-control",
       "path": "latest/radars/standard/sultai-control.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1000,11 +1076,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "standard",
       "archetype": "temur-prowess",
       "path": "latest/radars/standard/temur-prowess.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1021,41 +1097,6 @@
       "archetype": "temur-stormsplitter",
       "path": "latest/radars/standard/temur-stormsplitter.json",
       "message": "No published decks were available for radar generation."
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "4c-sacrifice",
-      "path": "latest/radars/standard/4c-sacrifice.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "grixis-control",
-      "path": "latest/radars/standard/grixis-control.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "grixis-mission",
-      "path": "latest/radars/standard/grixis-mission.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "izzet-mission",
-      "path": "latest/radars/standard/izzet-mission.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "jeskai-mission",
-      "path": "latest/radars/standard/jeskai-mission.json"
     },
     {
       "scope": "archetype-radar",
@@ -1098,13 +1139,6 @@
       "format": "standard",
       "archetype": "wur",
       "path": "latest/radars/standard/wur.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "wurg",
-      "path": "latest/radars/standard/wurg.json"
     },
     {
       "scope": "format-card-pool",

@@ -1,15 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-09T11:33:29Z",
+  "generated_at": "2026-12-10T03:12:30Z",
   "command": "scrape-radars-pauper",
-  "status": "hard-failure",
+  "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 42,
-    "skipped": 37,
-    "hard-failure": 7,
-    "stale-fallback": 2
+    "success": 52,
+    "skipped": 37
   },
   "results": [
     {
@@ -53,34 +51,32 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "azorius-affinity",
-      "path": "latest/radars/pauper/azorius-affinity.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/azorius-affinity.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "azorius-faeries",
+      "path": "latest/radars/pauper/azorius-faeries.json"
     },
     {
       "scope": "archetype-radar",
       "status": "skipped",
       "format": "pauper",
-      "archetype": "azorius-faeries",
-      "path": "latest/radars/pauper/azorius-faeries.json",
+      "archetype": "azorius-gates",
+      "path": "latest/radars/pauper/azorius-gates.json",
       "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
       "status": "success",
       "format": "pauper",
-      "archetype": "azorius-gates",
-      "path": "latest/radars/pauper/azorius-gates.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "hard-failure",
-      "format": "pauper",
       "archetype": "bant-control",
-      "path": "latest/radars/pauper/bant-control.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/bant-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -129,19 +125,19 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "boros-synthesizer",
       "path": "latest/radars/pauper/boros-synthesizer.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "burn",
       "path": "latest/radars/pauper/burn.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -160,11 +156,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "dimir-affinity",
-      "path": "latest/radars/pauper/dimir-affinity.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/dimir-affinity.json"
     },
     {
       "scope": "archetype-radar",
@@ -182,11 +177,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "success",
       "format": "pauper",
       "archetype": "dimir-terror",
-      "path": "latest/radars/pauper/dimir-terror.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/dimir-terror.json"
     },
     {
       "scope": "archetype-radar",
@@ -218,11 +212,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "esper-ephemerate",
-      "path": "latest/radars/pauper/esper-ephemerate.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/esper-ephemerate.json"
     },
     {
       "scope": "archetype-radar",
@@ -353,11 +346,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "jeskai-affinity",
-      "path": "latest/radars/pauper/jeskai-affinity.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/jeskai-affinity.json"
     },
     {
       "scope": "archetype-radar",
@@ -415,11 +407,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "mardu-synthesizer",
-      "path": "latest/radars/pauper/mardu-synthesizer.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/mardu-synthesizer.json"
     },
     {
       "scope": "archetype-radar",
@@ -462,11 +453,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "success",
       "format": "pauper",
       "archetype": "mono-red-pingers",
-      "path": "latest/radars/pauper/mono-red-pingers.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/mono-red-pingers.json"
     },
     {
       "scope": "archetype-radar",
@@ -553,11 +543,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "slivers",
-      "path": "latest/radars/pauper/slivers.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/slivers.json"
     },
     {
       "scope": "archetype-radar",
@@ -659,6 +648,13 @@
       "format": "pauper",
       "archetype": "w",
       "path": "latest/radars/pauper/w.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "wubg",
+      "path": "latest/radars/pauper/wubg.json"
     },
     {
       "scope": "archetype-radar",

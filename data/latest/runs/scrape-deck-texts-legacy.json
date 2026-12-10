@@ -1,14 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-09T11:29:42Z",
+  "generated_at": "2026-12-10T03:08:46Z",
   "command": "scrape-deck-texts-legacy",
-  "status": "hard-failure",
+  "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 34,
-    "skipped": 24,
-    "hard-failure": 62
+    "success": 77,
+    "skipped": 28
   },
   "results": [
     {
@@ -19,10 +18,11 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "affinity-stompy",
-      "path": "latest/decks/legacy/affinity-stompy.json"
+      "path": "latest/decks/legacy/affinity-stompy.json",
+      "message": "No decks found within the last 7 days."
     },
     {
       "scope": "archetype-decks",
@@ -145,10 +145,11 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "doomsday",
-      "path": "latest/decks/legacy/doomsday.json"
+      "path": "latest/decks/legacy/doomsday.json",
+      "message": "No decks found within the last 7 days."
     },
     {
       "scope": "archetype-decks",
@@ -172,13 +173,6 @@
       "archetype": "esper-control",
       "path": "latest/decks/legacy/esper-control.json",
       "message": "No decks found within the last 7 days."
-    },
-    {
-      "scope": "archetype-decks",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "esper-tempo",
-      "path": "latest/decks/legacy/esper-tempo.json"
     },
     {
       "scope": "archetype-decks",
@@ -234,10 +228,11 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "jeskai-tempo",
-      "path": "latest/decks/legacy/jeskai-tempo.json"
+      "path": "latest/decks/legacy/jeskai-tempo.json",
+      "message": "No decks found within the last 7 days."
     },
     {
       "scope": "archetype-decks",
@@ -316,18 +311,18 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
-      "format": "legacy",
-      "archetype": "nic-fit",
-      "path": "latest/decks/legacy/nic-fit.json",
-      "message": "No decks found within the last 7 days."
-    },
-    {
-      "scope": "archetype-decks",
       "status": "success",
       "format": "legacy",
       "archetype": "ocelot-pride-midrange",
       "path": "latest/decks/legacy/ocelot-pride-midrange.json"
+    },
+    {
+      "scope": "archetype-decks",
+      "status": "skipped",
+      "format": "legacy",
+      "archetype": "ocelot-pride-tempo",
+      "path": "latest/decks/legacy/ocelot-pride-tempo.json",
+      "message": "No decks found within the last 7 days."
     },
     {
       "scope": "archetype-decks",
@@ -422,6 +417,14 @@
       "scope": "archetype-decks",
       "status": "skipped",
       "format": "legacy",
+      "archetype": "temur-cascade",
+      "path": "latest/decks/legacy/temur-cascade.json",
+      "message": "No decks found within the last 7 days."
+    },
+    {
+      "scope": "archetype-decks",
+      "status": "skipped",
+      "format": "legacy",
       "archetype": "the-epic-gamble",
       "path": "latest/decks/legacy/the-epic-gamble.json",
       "message": "No decks found within the last 7 days."
@@ -442,499 +445,332 @@
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064077",
-      "path": "archive/deck-texts/legacy/8064077.json",
-      "message": "Could not parse deck data for deck 8064077"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064078",
-      "path": "archive/deck-texts/legacy/8064078.json",
-      "message": "Could not parse deck data for deck 8064078"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064079",
-      "path": "archive/deck-texts/legacy/8064079.json",
-      "message": "Could not parse deck data for deck 8064079"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064080",
-      "path": "archive/deck-texts/legacy/8064080.json",
-      "message": "Could not parse deck data for deck 8064080"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064081",
-      "path": "archive/deck-texts/legacy/8064081.json",
-      "message": "Could not parse deck data for deck 8064081"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064082",
-      "path": "archive/deck-texts/legacy/8064082.json",
-      "message": "Could not parse deck data for deck 8064082"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064083",
-      "path": "archive/deck-texts/legacy/8064083.json",
-      "message": "Could not parse deck data for deck 8064083"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064084",
-      "path": "archive/deck-texts/legacy/8064084.json",
-      "message": "Could not parse deck data for deck 8064084"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064085",
-      "path": "archive/deck-texts/legacy/8064085.json",
-      "message": "Could not parse deck data for deck 8064085"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064086",
-      "path": "archive/deck-texts/legacy/8064086.json",
-      "message": "Could not parse deck data for deck 8064086"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064087",
-      "path": "archive/deck-texts/legacy/8064087.json",
-      "message": "Could not parse deck data for deck 8064087"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064089",
-      "path": "archive/deck-texts/legacy/8064089.json",
-      "message": "Could not parse deck data for deck 8064089"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064090",
-      "path": "archive/deck-texts/legacy/8064090.json",
-      "message": "Could not parse deck data for deck 8064090"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8064091",
-      "path": "archive/deck-texts/legacy/8064091.json",
-      "message": "Could not parse deck data for deck 8064091"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064918",
-      "path": "archive/deck-texts/legacy/8064918.json",
-      "message": "Could not parse deck data for deck 8064918"
+      "path": "archive/deck-texts/legacy/8064918.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064921",
-      "path": "archive/deck-texts/legacy/8064921.json",
-      "message": "Could not parse deck data for deck 8064921"
+      "path": "archive/deck-texts/legacy/8064921.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064924",
-      "path": "archive/deck-texts/legacy/8064924.json",
-      "message": "Could not parse deck data for deck 8064924"
+      "path": "archive/deck-texts/legacy/8064924.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064925",
-      "path": "archive/deck-texts/legacy/8064925.json",
-      "message": "Could not parse deck data for deck 8064925"
+      "path": "archive/deck-texts/legacy/8064925.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064926",
-      "path": "archive/deck-texts/legacy/8064926.json",
-      "message": "Could not parse deck data for deck 8064926"
+      "path": "archive/deck-texts/legacy/8064926.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064927",
-      "path": "archive/deck-texts/legacy/8064927.json",
-      "message": "Could not parse deck data for deck 8064927"
+      "path": "archive/deck-texts/legacy/8064927.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064928",
-      "path": "archive/deck-texts/legacy/8064928.json",
-      "message": "Could not parse deck data for deck 8064928"
+      "path": "archive/deck-texts/legacy/8064928.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8064929",
-      "path": "archive/deck-texts/legacy/8064929.json",
-      "message": "Could not parse deck data for deck 8064929"
+      "path": "archive/deck-texts/legacy/8064929.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "legacy",
-      "deck_id": "8066651",
-      "path": "archive/deck-texts/legacy/8066651.json",
-      "message": "Could not parse deck data for deck 8066651"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066653",
-      "path": "archive/deck-texts/legacy/8066653.json",
-      "message": "Could not parse deck data for deck 8066653"
+      "path": "archive/deck-texts/legacy/8066653.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066654",
-      "path": "archive/deck-texts/legacy/8066654.json",
-      "message": "Could not parse deck data for deck 8066654"
+      "path": "archive/deck-texts/legacy/8066654.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066655",
-      "path": "archive/deck-texts/legacy/8066655.json",
-      "message": "Could not parse deck data for deck 8066655"
+      "path": "archive/deck-texts/legacy/8066655.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066656",
-      "path": "archive/deck-texts/legacy/8066656.json",
-      "message": "Could not parse deck data for deck 8066656"
+      "path": "archive/deck-texts/legacy/8066656.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066659",
-      "path": "archive/deck-texts/legacy/8066659.json",
-      "message": "Could not parse deck data for deck 8066659"
+      "path": "archive/deck-texts/legacy/8066659.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066661",
-      "path": "archive/deck-texts/legacy/8066661.json",
-      "message": "Could not parse deck data for deck 8066661"
+      "path": "archive/deck-texts/legacy/8066661.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066662",
-      "path": "archive/deck-texts/legacy/8066662.json",
-      "message": "Could not parse deck data for deck 8066662"
+      "path": "archive/deck-texts/legacy/8066662.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066664",
-      "path": "archive/deck-texts/legacy/8066664.json",
-      "message": "Could not parse deck data for deck 8066664"
+      "path": "archive/deck-texts/legacy/8066664.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066665",
-      "path": "archive/deck-texts/legacy/8066665.json",
-      "message": "Could not parse deck data for deck 8066665"
+      "path": "archive/deck-texts/legacy/8066665.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066666",
-      "path": "archive/deck-texts/legacy/8066666.json",
-      "message": "Could not parse deck data for deck 8066666"
+      "path": "archive/deck-texts/legacy/8066666.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066667",
-      "path": "archive/deck-texts/legacy/8066667.json",
-      "message": "Could not parse deck data for deck 8066667"
+      "path": "archive/deck-texts/legacy/8066667.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066669",
-      "path": "archive/deck-texts/legacy/8066669.json",
-      "message": "Could not parse deck data for deck 8066669"
+      "path": "archive/deck-texts/legacy/8066669.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066670",
-      "path": "archive/deck-texts/legacy/8066670.json",
-      "message": "Could not parse deck data for deck 8066670"
+      "path": "archive/deck-texts/legacy/8066670.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066671",
-      "path": "archive/deck-texts/legacy/8066671.json",
-      "message": "Could not parse deck data for deck 8066671"
+      "path": "archive/deck-texts/legacy/8066671.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066672",
-      "path": "archive/deck-texts/legacy/8066672.json",
-      "message": "Could not parse deck data for deck 8066672"
+      "path": "archive/deck-texts/legacy/8066672.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066674",
-      "path": "archive/deck-texts/legacy/8066674.json",
-      "message": "Could not parse deck data for deck 8066674"
+      "path": "archive/deck-texts/legacy/8066674.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066675",
-      "path": "archive/deck-texts/legacy/8066675.json",
-      "message": "Could not parse deck data for deck 8066675"
+      "path": "archive/deck-texts/legacy/8066675.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066676",
-      "path": "archive/deck-texts/legacy/8066676.json",
-      "message": "Could not parse deck data for deck 8066676"
+      "path": "archive/deck-texts/legacy/8066676.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066677",
-      "path": "archive/deck-texts/legacy/8066677.json",
-      "message": "Could not parse deck data for deck 8066677"
+      "path": "archive/deck-texts/legacy/8066677.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066678",
-      "path": "archive/deck-texts/legacy/8066678.json",
-      "message": "Could not parse deck data for deck 8066678"
+      "path": "archive/deck-texts/legacy/8066678.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066679",
-      "path": "archive/deck-texts/legacy/8066679.json",
-      "message": "Could not parse deck data for deck 8066679"
+      "path": "archive/deck-texts/legacy/8066679.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066680",
-      "path": "archive/deck-texts/legacy/8066680.json",
-      "message": "Could not parse deck data for deck 8066680"
+      "path": "archive/deck-texts/legacy/8066680.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066681",
-      "path": "archive/deck-texts/legacy/8066681.json",
-      "message": "Could not parse deck data for deck 8066681"
+      "path": "archive/deck-texts/legacy/8066681.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066682",
-      "path": "archive/deck-texts/legacy/8066682.json",
-      "message": "Could not parse deck data for deck 8066682"
+      "path": "archive/deck-texts/legacy/8066682.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066683",
-      "path": "archive/deck-texts/legacy/8066683.json",
-      "message": "Could not parse deck data for deck 8066683"
+      "path": "archive/deck-texts/legacy/8066683.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8066684",
-      "path": "archive/deck-texts/legacy/8066684.json",
-      "message": "Could not parse deck data for deck 8066684"
+      "path": "archive/deck-texts/legacy/8066684.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067573",
-      "path": "archive/deck-texts/legacy/8067573.json",
-      "message": "Could not parse deck data for deck 8067573"
+      "path": "archive/deck-texts/legacy/8067573.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067574",
-      "path": "archive/deck-texts/legacy/8067574.json",
-      "message": "Could not parse deck data for deck 8067574"
+      "path": "archive/deck-texts/legacy/8067574.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067575",
-      "path": "archive/deck-texts/legacy/8067575.json",
-      "message": "Could not parse deck data for deck 8067575"
+      "path": "archive/deck-texts/legacy/8067575.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067576",
-      "path": "archive/deck-texts/legacy/8067576.json",
-      "message": "Could not parse deck data for deck 8067576"
+      "path": "archive/deck-texts/legacy/8067576.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067577",
-      "path": "archive/deck-texts/legacy/8067577.json",
-      "message": "Could not parse deck data for deck 8067577"
+      "path": "archive/deck-texts/legacy/8067577.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067578",
-      "path": "archive/deck-texts/legacy/8067578.json",
-      "message": "Could not parse deck data for deck 8067578"
+      "path": "archive/deck-texts/legacy/8067578.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067579",
-      "path": "archive/deck-texts/legacy/8067579.json",
-      "message": "Could not parse deck data for deck 8067579"
+      "path": "archive/deck-texts/legacy/8067579.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067580",
-      "path": "archive/deck-texts/legacy/8067580.json",
-      "message": "Could not parse deck data for deck 8067580"
+      "path": "archive/deck-texts/legacy/8067580.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067581",
-      "path": "archive/deck-texts/legacy/8067581.json",
-      "message": "Could not parse deck data for deck 8067581"
+      "path": "archive/deck-texts/legacy/8067581.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067582",
-      "path": "archive/deck-texts/legacy/8067582.json",
-      "message": "Could not parse deck data for deck 8067582"
+      "path": "archive/deck-texts/legacy/8067582.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067583",
-      "path": "archive/deck-texts/legacy/8067583.json",
-      "message": "Could not parse deck data for deck 8067583"
+      "path": "archive/deck-texts/legacy/8067583.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067585",
-      "path": "archive/deck-texts/legacy/8067585.json",
-      "message": "Could not parse deck data for deck 8067585"
+      "path": "archive/deck-texts/legacy/8067585.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "deck_id": "8067586",
-      "path": "archive/deck-texts/legacy/8067586.json",
-      "message": "Could not parse deck data for deck 8067586"
+      "path": "archive/deck-texts/legacy/8067586.json"
     }
   ]
 }

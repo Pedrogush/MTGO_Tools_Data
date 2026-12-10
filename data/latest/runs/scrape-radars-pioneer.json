@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-09T11:33:28Z",
+  "generated_at": "2026-12-10T03:12:29Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 50,
-    "success": 50
+    "skipped": 54,
+    "success": 44
   },
   "results": [
     {
@@ -126,10 +126,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "azorius-control",
-      "path": "latest/radars/pioneer/azorius-control.json"
+      "path": "latest/radars/pioneer/azorius-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -163,10 +164,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "boros-burn",
-      "path": "latest/radars/pioneer/boros-burn.json"
+      "path": "latest/radars/pioneer/boros-burn.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -239,10 +241,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "dimir-rona-combo",
-      "path": "latest/radars/pioneer/dimir-rona-combo.json"
+      "path": "latest/radars/pioneer/dimir-rona-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -513,10 +516,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "orzhov-greasefang",
-      "path": "latest/radars/pioneer/orzhov-greasefang.json"
+      "path": "latest/radars/pioneer/orzhov-greasefang.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -680,13 +684,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
-      "archetype": "b",
-      "path": "latest/radars/pioneer/b.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "pioneer",
       "archetype": "brg",
       "path": "latest/radars/pioneer/brg.json"
     },
@@ -717,13 +714,6 @@
       "format": "pioneer",
       "archetype": "wb",
       "path": "latest/radars/pioneer/wb.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "pioneer",
-      "archetype": "wr",
-      "path": "latest/radars/pioneer/wr.json"
     },
     {
       "scope": "archetype-radar",

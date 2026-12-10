@@ -1,14 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-09T11:29:46Z",
+  "generated_at": "2026-12-10T03:08:55Z",
   "command": "scrape-deck-texts-pauper",
-  "status": "hard-failure",
+  "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 22,
-    "skipped": 39,
-    "hard-failure": 38
+    "success": 79,
+    "skipped": 32
   },
   "results": [
     {
@@ -51,11 +50,10 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "azorius-faeries",
-      "path": "latest/decks/pauper/azorius-faeries.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/azorius-faeries.json"
     },
     {
       "scope": "archetype-decks",
@@ -82,32 +80,34 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "success",
-      "format": "pauper",
-      "archetype": "bogles",
-      "path": "latest/decks/pauper/bogles.json"
-    },
-    {
-      "scope": "archetype-decks",
       "status": "skipped",
       "format": "pauper",
-      "archetype": "boros-moxite",
-      "path": "latest/decks/pauper/boros-moxite.json",
+      "archetype": "bogles",
+      "path": "latest/decks/pauper/bogles.json",
       "message": "No decks found within the last 7 days."
     },
     {
       "scope": "archetype-decks",
       "status": "success",
       "format": "pauper",
-      "archetype": "boros-synthesizer",
-      "path": "latest/decks/pauper/boros-synthesizer.json"
+      "archetype": "boros-moxite",
+      "path": "latest/decks/pauper/boros-moxite.json"
     },
     {
       "scope": "archetype-decks",
-      "status": "success",
+      "status": "skipped",
+      "format": "pauper",
+      "archetype": "boros-synthesizer",
+      "path": "latest/decks/pauper/boros-synthesizer.json",
+      "message": "No decks found within the last 7 days."
+    },
+    {
+      "scope": "archetype-decks",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "burn",
-      "path": "latest/decks/pauper/burn.json"
+      "path": "latest/decks/pauper/burn.json",
+      "message": "No decks found within the last 7 days."
     },
     {
       "scope": "archetype-decks",
@@ -147,19 +147,17 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "dredge",
-      "path": "latest/decks/pauper/dredge.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/dredge.json"
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "elves",
-      "path": "latest/decks/pauper/elves.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/elves.json"
     },
     {
       "scope": "archetype-decks",
@@ -185,11 +183,10 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "familiars",
-      "path": "latest/decks/pauper/familiars.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/familiars.json"
     },
     {
       "scope": "archetype-decks",
@@ -223,11 +220,10 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "grixis-affinity",
-      "path": "latest/decks/pauper/grixis-affinity.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/grixis-affinity.json"
     },
     {
       "scope": "archetype-decks",
@@ -294,11 +290,10 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "jeskai-ephemerate",
-      "path": "latest/decks/pauper/jeskai-ephemerate.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/jeskai-ephemerate.json"
     },
     {
       "scope": "archetype-decks",
@@ -330,6 +325,13 @@
       "archetype": "mardu-ephemerate",
       "path": "latest/decks/pauper/mardu-ephemerate.json",
       "message": "No decks found within the last 7 days."
+    },
+    {
+      "scope": "archetype-decks",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "mardu-synthesizer",
+      "path": "latest/decks/pauper/mardu-synthesizer.json"
     },
     {
       "scope": "archetype-decks",
@@ -372,14 +374,6 @@
       "scope": "archetype-decks",
       "status": "skipped",
       "format": "pauper",
-      "archetype": "mono-blue-delver",
-      "path": "latest/decks/pauper/mono-blue-delver.json",
-      "message": "No decks found within the last 7 days."
-    },
-    {
-      "scope": "archetype-decks",
-      "status": "skipped",
-      "format": "pauper",
       "archetype": "mono-blue-faeries",
       "path": "latest/decks/pauper/mono-blue-faeries.json",
       "message": "No decks found within the last 7 days."
@@ -402,19 +396,17 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "rakdos-madness",
-      "path": "latest/decks/pauper/rakdos-madness.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/rakdos-madness.json"
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "ruby-storm",
-      "path": "latest/decks/pauper/ruby-storm.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/pauper/ruby-storm.json"
     },
     {
       "scope": "archetype-decks",
@@ -478,307 +470,353 @@
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063060",
-      "path": "archive/deck-texts/pauper/8063060.json",
-      "message": "Could not parse deck data for deck 8063060"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063061",
-      "path": "archive/deck-texts/pauper/8063061.json",
-      "message": "Could not parse deck data for deck 8063061"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063062",
-      "path": "archive/deck-texts/pauper/8063062.json",
-      "message": "Could not parse deck data for deck 8063062"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063063",
-      "path": "archive/deck-texts/pauper/8063063.json",
-      "message": "Could not parse deck data for deck 8063063"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063064",
-      "path": "archive/deck-texts/pauper/8063064.json",
-      "message": "Could not parse deck data for deck 8063064"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063065",
-      "path": "archive/deck-texts/pauper/8063065.json",
-      "message": "Could not parse deck data for deck 8063065"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063066",
-      "path": "archive/deck-texts/pauper/8063066.json",
-      "message": "Could not parse deck data for deck 8063066"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063330",
-      "path": "archive/deck-texts/pauper/8063330.json",
-      "message": "Could not parse deck data for deck 8063330"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063331",
-      "path": "archive/deck-texts/pauper/8063331.json",
-      "message": "Could not parse deck data for deck 8063331"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063332",
-      "path": "archive/deck-texts/pauper/8063332.json",
-      "message": "Could not parse deck data for deck 8063332"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063333",
-      "path": "archive/deck-texts/pauper/8063333.json",
-      "message": "Could not parse deck data for deck 8063333"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063334",
-      "path": "archive/deck-texts/pauper/8063334.json",
-      "message": "Could not parse deck data for deck 8063334"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063335",
-      "path": "archive/deck-texts/pauper/8063335.json",
-      "message": "Could not parse deck data for deck 8063335"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063337",
-      "path": "archive/deck-texts/pauper/8063337.json",
-      "message": "Could not parse deck data for deck 8063337"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063338",
-      "path": "archive/deck-texts/pauper/8063338.json",
-      "message": "Could not parse deck data for deck 8063338"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
-      "format": "pauper",
-      "deck_id": "8063339",
-      "path": "archive/deck-texts/pauper/8063339.json",
-      "message": "Could not parse deck data for deck 8063339"
-    },
-    {
-      "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8064931",
-      "path": "archive/deck-texts/pauper/8064931.json",
-      "message": "Could not parse deck data for deck 8064931"
+      "path": "archive/deck-texts/pauper/8064931.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8064932",
-      "path": "archive/deck-texts/pauper/8064932.json",
-      "message": "Could not parse deck data for deck 8064932"
+      "path": "archive/deck-texts/pauper/8064932.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8064933",
-      "path": "archive/deck-texts/pauper/8064933.json",
-      "message": "Could not parse deck data for deck 8064933"
+      "path": "archive/deck-texts/pauper/8064933.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8064934",
-      "path": "archive/deck-texts/pauper/8064934.json",
-      "message": "Could not parse deck data for deck 8064934"
+      "path": "archive/deck-texts/pauper/8064934.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8064935",
-      "path": "archive/deck-texts/pauper/8064935.json",
-      "message": "Could not parse deck data for deck 8064935"
+      "path": "archive/deck-texts/pauper/8064935.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067360",
-      "path": "archive/deck-texts/pauper/8067360.json",
-      "message": "Could not parse deck data for deck 8067360"
+      "path": "archive/deck-texts/pauper/8067360.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067361",
-      "path": "archive/deck-texts/pauper/8067361.json",
-      "message": "Could not parse deck data for deck 8067361"
+      "path": "archive/deck-texts/pauper/8067361.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067362",
-      "path": "archive/deck-texts/pauper/8067362.json",
-      "message": "Could not parse deck data for deck 8067362"
+      "path": "archive/deck-texts/pauper/8067362.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067363",
-      "path": "archive/deck-texts/pauper/8067363.json",
-      "message": "Could not parse deck data for deck 8067363"
+      "path": "archive/deck-texts/pauper/8067363.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067364",
-      "path": "archive/deck-texts/pauper/8067364.json",
-      "message": "Could not parse deck data for deck 8067364"
+      "path": "archive/deck-texts/pauper/8067364.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067365",
-      "path": "archive/deck-texts/pauper/8067365.json",
-      "message": "Could not parse deck data for deck 8067365"
+      "path": "archive/deck-texts/pauper/8067365.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067366",
-      "path": "archive/deck-texts/pauper/8067366.json",
-      "message": "Could not parse deck data for deck 8067366"
+      "path": "archive/deck-texts/pauper/8067366.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067485",
-      "path": "archive/deck-texts/pauper/8067485.json",
-      "message": "Could not parse deck data for deck 8067485"
+      "path": "archive/deck-texts/pauper/8067485.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067486",
-      "path": "archive/deck-texts/pauper/8067486.json",
-      "message": "Could not parse deck data for deck 8067486"
+      "path": "archive/deck-texts/pauper/8067486.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067487",
-      "path": "archive/deck-texts/pauper/8067487.json",
-      "message": "Could not parse deck data for deck 8067487"
+      "path": "archive/deck-texts/pauper/8067487.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067488",
-      "path": "archive/deck-texts/pauper/8067488.json",
-      "message": "Could not parse deck data for deck 8067488"
+      "path": "archive/deck-texts/pauper/8067488.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067489",
-      "path": "archive/deck-texts/pauper/8067489.json",
-      "message": "Could not parse deck data for deck 8067489"
+      "path": "archive/deck-texts/pauper/8067489.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067490",
-      "path": "archive/deck-texts/pauper/8067490.json",
-      "message": "Could not parse deck data for deck 8067490"
+      "path": "archive/deck-texts/pauper/8067490.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067491",
-      "path": "archive/deck-texts/pauper/8067491.json",
-      "message": "Could not parse deck data for deck 8067491"
+      "path": "archive/deck-texts/pauper/8067491.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067587",
-      "path": "archive/deck-texts/pauper/8067587.json",
-      "message": "Could not parse deck data for deck 8067587"
+      "path": "archive/deck-texts/pauper/8067587.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067588",
-      "path": "archive/deck-texts/pauper/8067588.json",
-      "message": "Could not parse deck data for deck 8067588"
+      "path": "archive/deck-texts/pauper/8067588.json"
     },
     {
       "scope": "deck-text",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "deck_id": "8067589",
-      "path": "archive/deck-texts/pauper/8067589.json",
-      "message": "Could not parse deck data for deck 8067589"
+      "path": "archive/deck-texts/pauper/8067589.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068629",
+      "path": "archive/deck-texts/pauper/8068629.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068630",
+      "path": "archive/deck-texts/pauper/8068630.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068631",
+      "path": "archive/deck-texts/pauper/8068631.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068632",
+      "path": "archive/deck-texts/pauper/8068632.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068634",
+      "path": "archive/deck-texts/pauper/8068634.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068635",
+      "path": "archive/deck-texts/pauper/8068635.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068636",
+      "path": "archive/deck-texts/pauper/8068636.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068637",
+      "path": "archive/deck-texts/pauper/8068637.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068638",
+      "path": "archive/deck-texts/pauper/8068638.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068639",
+      "path": "archive/deck-texts/pauper/8068639.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068640",
+      "path": "archive/deck-texts/pauper/8068640.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068641",
+      "path": "archive/deck-texts/pauper/8068641.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068642",
+      "path": "archive/deck-texts/pauper/8068642.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068643",
+      "path": "archive/deck-texts/pauper/8068643.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068644",
+      "path": "archive/deck-texts/pauper/8068644.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068645",
+      "path": "archive/deck-texts/pauper/8068645.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068646",
+      "path": "archive/deck-texts/pauper/8068646.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068647",
+      "path": "archive/deck-texts/pauper/8068647.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068648",
+      "path": "archive/deck-texts/pauper/8068648.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068649",
+      "path": "archive/deck-texts/pauper/8068649.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068650",
+      "path": "archive/deck-texts/pauper/8068650.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068651",
+      "path": "archive/deck-texts/pauper/8068651.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068652",
+      "path": "archive/deck-texts/pauper/8068652.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068653",
+      "path": "archive/deck-texts/pauper/8068653.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068655",
+      "path": "archive/deck-texts/pauper/8068655.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068656",
+      "path": "archive/deck-texts/pauper/8068656.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068657",
+      "path": "archive/deck-texts/pauper/8068657.json"
+    },
+    {
+      "scope": "deck-text",
+      "status": "success",
+      "format": "pauper",
+      "deck_id": "8068659",
+      "path": "archive/deck-texts/pauper/8068659.json"
     }
   ]
 }

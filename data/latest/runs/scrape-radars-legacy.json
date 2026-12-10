@@ -1,15 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-09T11:33:30Z",
+  "generated_at": "2026-12-10T03:12:43Z",
   "command": "scrape-radars-legacy",
-  "status": "hard-failure",
+  "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 28,
-    "stale-fallback": 4,
-    "success": 63,
-    "hard-failure": 6
+    "skipped": 32,
+    "success": 70
   },
   "results": [
     {
@@ -30,11 +28,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "success",
       "format": "legacy",
       "archetype": "affinity-stompy",
-      "path": "latest/radars/legacy/affinity-stompy.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/affinity-stompy.json"
     },
     {
       "scope": "archetype-radar",
@@ -96,18 +93,18 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "archetype": "beseech-storm",
-      "path": "latest/radars/legacy/beseech-storm.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/beseech-storm.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "blue-artifacts",
-      "path": "latest/radars/legacy/blue-artifacts.json"
+      "path": "latest/radars/legacy/blue-artifacts.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -134,19 +131,17 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "archetype": "boros-initiative",
-      "path": "latest/radars/legacy/boros-initiative.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/boros-initiative.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "success",
       "format": "legacy",
       "archetype": "burn",
-      "path": "latest/radars/legacy/burn.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/burn.json"
     },
     {
       "scope": "archetype-radar",
@@ -157,11 +152,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "success",
       "format": "legacy",
       "archetype": "cradle-control",
-      "path": "latest/radars/legacy/cradle-control.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/cradle-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -253,11 +247,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "archetype": "esper-tempo",
-      "path": "latest/radars/legacy/esper-tempo.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/esper-tempo.json"
     },
     {
       "scope": "archetype-radar",
@@ -269,11 +262,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "archetype": "goblins",
-      "path": "latest/radars/legacy/goblins.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/goblins.json"
     },
     {
       "scope": "archetype-radar",
@@ -361,11 +353,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "jeskai-tempo",
       "path": "latest/radars/legacy/jeskai-tempo.json",
-      "message": "No deck texts were available for radar generation."
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -413,10 +405,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "merfolk",
-      "path": "latest/radars/legacy/merfolk.json"
+      "path": "latest/radars/legacy/merfolk.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -428,11 +421,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "archetype": "mono-black-pox",
-      "path": "latest/radars/legacy/mono-black-pox.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/mono-black-pox.json"
     },
     {
       "scope": "archetype-radar",
@@ -580,11 +572,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "legacy",
       "archetype": "sultai-control",
-      "path": "latest/radars/legacy/sultai-control.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/legacy/sultai-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -599,6 +590,14 @@
       "format": "legacy",
       "archetype": "sultai-tempo",
       "path": "latest/radars/legacy/sultai-tempo.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "legacy",
+      "archetype": "temur-cascade",
+      "path": "latest/radars/legacy/temur-cascade.json",
       "message": "No published decks were available for radar generation."
     },
     {

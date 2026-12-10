@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-10T03:12:38Z",
+  "generated_at": "2026-12-10T22:54:31Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 70,
-    "skipped": 81
+    "success": 72,
+    "skipped": 80
   },
   "results": [
     {
@@ -216,11 +216,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "boros-aggro",
-      "path": "latest/radars/standard/boros-aggro.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/boros-aggro.json"
     },
     {
       "scope": "archetype-radar",
@@ -1126,6 +1125,13 @@
       "format": "standard",
       "archetype": "wrg",
       "path": "latest/radars/standard/wrg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "wu",
+      "path": "latest/radars/standard/wu.json"
     },
     {
       "scope": "archetype-radar",

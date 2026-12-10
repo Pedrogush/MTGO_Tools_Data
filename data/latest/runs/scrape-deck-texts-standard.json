@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-10T03:08:45Z",
+  "generated_at": "2026-12-10T22:52:08Z",
   "command": "scrape-deck-texts-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 1,
-    "skipped": 61
+    "success": 3,
+    "skipped": 59
   },
   "results": [
     {
@@ -108,6 +108,14 @@
       "scope": "archetype-decks",
       "status": "skipped",
       "format": "standard",
+      "archetype": "boros-aggro",
+      "path": "latest/decks/standard/boros-aggro.json",
+      "message": "No decks found within the last 7 days."
+    },
+    {
+      "scope": "archetype-decks",
+      "status": "skipped",
+      "format": "standard",
       "archetype": "boros-dragons",
       "path": "latest/decks/standard/boros-dragons.json",
       "message": "No decks found within the last 7 days."
@@ -130,11 +138,10 @@
     },
     {
       "scope": "archetype-decks",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "boros-tokens",
-      "path": "latest/decks/standard/boros-tokens.json",
-      "message": "No decks found within the last 7 days."
+      "path": "latest/decks/standard/boros-tokens.json"
     },
     {
       "scope": "archetype-decks",
@@ -324,14 +331,6 @@
       "scope": "archetype-decks",
       "status": "skipped",
       "format": "standard",
-      "archetype": "jeskai-manufacturing",
-      "path": "latest/decks/standard/jeskai-manufacturing.json",
-      "message": "No decks found within the last 7 days."
-    },
-    {
-      "scope": "archetype-decks",
-      "status": "skipped",
-      "format": "standard",
       "archetype": "jeskai-mission",
       "path": "latest/decks/standard/jeskai-mission.json",
       "message": "All MTGGoldfish rows were MTGO events; published via mtgo-decklists."
@@ -372,14 +371,6 @@
       "scope": "archetype-decks",
       "status": "skipped",
       "format": "standard",
-      "archetype": "mono-blue-control",
-      "path": "latest/decks/standard/mono-blue-control.json",
-      "message": "No decks found within the last 7 days."
-    },
-    {
-      "scope": "archetype-decks",
-      "status": "skipped",
-      "format": "standard",
       "archetype": "mono-green-landfall",
       "path": "latest/decks/standard/mono-green-landfall.json",
       "message": "No decks found within the last 7 days."
@@ -414,6 +405,14 @@
       "format": "standard",
       "archetype": "rakdos-discard",
       "path": "latest/decks/standard/rakdos-discard.json",
+      "message": "No decks found within the last 7 days."
+    },
+    {
+      "scope": "archetype-decks",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "rakdos-lizards",
+      "path": "latest/decks/standard/rakdos-lizards.json",
       "message": "No decks found within the last 7 days."
     },
     {
@@ -498,9 +497,10 @@
     },
     {
       "scope": "deck-text",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
-      "message": "No deck IDs were available for deck-text publishing."
+      "deck_id": "8069445",
+      "path": "archive/deck-texts/standard/8069445.json"
     }
   ]
 }

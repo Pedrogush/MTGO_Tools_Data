@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-10T22:54:34Z",
+  "generated_at": "2026-12-11T15:13:32Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 54,
-    "success": 44
+    "skipped": 52,
+    "success": 48
   },
   "results": [
     {
@@ -126,11 +126,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "azorius-control",
-      "path": "latest/radars/pioneer/azorius-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/azorius-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -264,11 +263,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "esper-control",
-      "path": "latest/radars/pioneer/esper-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/esper-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -294,10 +292,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "grixis-transmogrify",
-      "path": "latest/radars/pioneer/grixis-transmogrify.json"
+      "path": "latest/radars/pioneer/grixis-transmogrify.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -364,11 +363,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "izzet-midrange",
-      "path": "latest/radars/pioneer/izzet-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/izzet-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -698,6 +696,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
+      "archetype": "mono-green-ramp",
+      "path": "latest/radars/pioneer/mono-green-ramp.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
       "archetype": "ub",
       "path": "latest/radars/pioneer/ub.json"
     },
@@ -719,6 +724,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
+      "archetype": "wr",
+      "path": "latest/radars/pioneer/wr.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
       "archetype": "wrg",
       "path": "latest/radars/pioneer/wrg.json"
     },
@@ -733,15 +745,15 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
-      "archetype": "wubg",
-      "path": "latest/radars/pioneer/wubg.json"
+      "archetype": "wub",
+      "path": "latest/radars/pioneer/wub.json"
     },
     {
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
-      "archetype": "wubr",
-      "path": "latest/radars/pioneer/wubr.json"
+      "archetype": "wubg",
+      "path": "latest/radars/pioneer/wubg.json"
     },
     {
       "scope": "format-card-pool",

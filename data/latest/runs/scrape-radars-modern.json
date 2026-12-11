@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-10T22:54:38Z",
+  "generated_at": "2026-12-11T15:13:33Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 87,
-    "skipped": 31
+    "success": 86,
+    "skipped": 32
   },
   "results": [
     {
@@ -19,10 +19,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "4c-hollowone",
-      "path": "latest/radars/modern/4c-hollowone.json"
+      "path": "latest/radars/modern/4c-hollowone.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -745,15 +746,15 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "r",
-      "path": "latest/radars/modern/r.json"
+      "archetype": "mono-white-midrange",
+      "path": "latest/radars/modern/mono-white-midrange.json"
     },
     {
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "rakdos-burn",
-      "path": "latest/radars/modern/rakdos-burn.json"
+      "archetype": "r",
+      "path": "latest/radars/modern/r.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-10T22:54:31Z",
+  "generated_at": "2026-12-11T15:13:26Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 72,
-    "skipped": 80
+    "success": 70,
+    "skipped": 82
   },
   "results": [
     {
@@ -899,10 +899,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "rakdos-lizards",
-      "path": "latest/radars/standard/rakdos-lizards.json"
+      "path": "latest/radars/standard/rakdos-lizards.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1047,10 +1048,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "temur-kona",
-      "path": "latest/radars/standard/temur-kona.json"
+      "path": "latest/radars/standard/temur-kona.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",

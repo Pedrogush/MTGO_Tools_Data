@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-10T22:54:46Z",
+  "generated_at": "2026-12-11T15:13:31Z",
   "command": "scrape-radars-vintage",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 15,
+    "skipped": 16,
     "success": 33
   },
   "results": [
@@ -64,10 +64,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "counter-vine",
-      "path": "latest/radars/vintage/counter-vine.json"
+      "path": "latest/radars/vintage/counter-vine.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -325,6 +326,13 @@
       "format": "vintage",
       "archetype": "esper-tinker",
       "path": "latest/radars/vintage/esper-tinker.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "vintage",
+      "archetype": "u",
+      "path": "latest/radars/vintage/u.json"
     },
     {
       "scope": "archetype-radar",

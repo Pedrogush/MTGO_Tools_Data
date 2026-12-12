@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-11T15:13:33Z",
+  "generated_at": "2026-12-12T09:44:28Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 86,
-    "skipped": 32
+    "success": 83,
+    "skipped": 35
   },
   "results": [
     {
@@ -62,10 +62,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "asmo-food",
-      "path": "latest/radars/modern/asmo-food.json"
+      "path": "latest/radars/modern/asmo-food.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -146,6 +147,14 @@
       "format": "modern",
       "archetype": "boros-ponza",
       "path": "latest/radars/modern/boros-ponza.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "modern",
+      "archetype": "cheeri0s",
+      "path": "latest/radars/modern/cheeri0s.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -241,11 +250,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "esper-reanimator",
-      "path": "latest/radars/modern/esper-reanimator.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/esper-reanimator.json"
     },
     {
       "scope": "archetype-radar",
@@ -257,10 +265,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "glimpse-combo",
-      "path": "latest/radars/modern/glimpse-combo.json"
+      "path": "latest/radars/modern/glimpse-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -278,10 +287,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "grixis-control",
-      "path": "latest/radars/modern/grixis-control.json"
+      "path": "latest/radars/modern/grixis-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -398,11 +408,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "jeskai-blink",
-      "path": "latest/radars/modern/jeskai-blink.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/jeskai-blink.json"
     },
     {
       "scope": "archetype-radar",
@@ -465,10 +474,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "mardu-energy",
-      "path": "latest/radars/modern/mardu-energy.json"
+      "path": "latest/radars/modern/mardu-energy.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -697,15 +707,15 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "4c-omnath",
-      "path": "latest/radars/modern/4c-omnath.json"
+      "archetype": "4c-control",
+      "path": "latest/radars/modern/4c-control.json"
     },
     {
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "bg",
-      "path": "latest/radars/modern/bg.json"
+      "archetype": "4c-omnath",
+      "path": "latest/radars/modern/4c-omnath.json"
     },
     {
       "scope": "archetype-radar",
@@ -776,13 +786,6 @@
       "format": "modern",
       "archetype": "thopter-combo",
       "path": "latest/radars/modern/thopter-combo.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "u",
-      "path": "latest/radars/modern/u.json"
     },
     {
       "scope": "archetype-radar",

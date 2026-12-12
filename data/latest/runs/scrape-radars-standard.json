@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-11T15:13:26Z",
+  "generated_at": "2026-12-12T09:44:39Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 70,
-    "skipped": 82
+    "success": 72,
+    "skipped": 83
   },
   "results": [
     {
@@ -84,6 +84,14 @@
       "format": "standard",
       "archetype": "4c-sacrifice",
       "path": "latest/radars/standard/4c-sacrifice.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "5c-artifacts",
+      "path": "latest/radars/standard/5c-artifacts.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -559,11 +567,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "izzet-looting",
-      "path": "latest/radars/standard/izzet-looting.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/izzet-looting.json"
     },
     {
       "scope": "archetype-radar",
@@ -657,10 +664,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "jeskai-momo",
-      "path": "latest/radars/standard/jeskai-momo.json"
+      "path": "latest/radars/standard/jeskai-momo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -841,6 +849,14 @@
       "format": "standard",
       "archetype": "naya-delirium",
       "path": "latest/radars/standard/naya-delirium.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "naya-gearhulk",
+      "path": "latest/radars/standard/naya-gearhulk.json",
       "message": "No published decks were available for radar generation."
     },
     {
@@ -1071,11 +1087,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "temur-prowess",
-      "path": "latest/radars/standard/temur-prowess.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/temur-prowess.json"
     },
     {
       "scope": "archetype-radar",
@@ -1097,6 +1112,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
+      "archetype": "ur",
+      "path": "latest/radars/standard/ur.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
       "archetype": "urg",
       "path": "latest/radars/standard/urg.json"
     },
@@ -1106,6 +1128,13 @@
       "format": "standard",
       "archetype": "wb",
       "path": "latest/radars/standard/wb.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "wbg",
+      "path": "latest/radars/standard/wbg.json"
     },
     {
       "scope": "archetype-radar",
@@ -1134,13 +1163,6 @@
       "format": "standard",
       "archetype": "wu",
       "path": "latest/radars/standard/wu.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "wub",
-      "path": "latest/radars/standard/wub.json"
     },
     {
       "scope": "archetype-radar",

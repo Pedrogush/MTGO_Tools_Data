@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T04:37:20Z",
+  "generated_at": "2026-12-13T21:44:49Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 82,
-    "skipped": 37
+    "success": 85,
+    "skipped": 36
   },
   "results": [
     {
@@ -150,11 +150,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "cheeri0s",
-      "path": "latest/radars/modern/cheeri0s.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/cheeri0s.json"
     },
     {
       "scope": "archetype-radar",
@@ -723,6 +722,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
+      "archetype": "bg",
+      "path": "latest/radars/modern/bg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
       "archetype": "br",
       "path": "latest/radars/modern/br.json"
     },
@@ -823,6 +829,13 @@
       "format": "modern",
       "archetype": "ur",
       "path": "latest/radars/modern/ur.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "w",
+      "path": "latest/radars/modern/w.json"
     },
     {
       "scope": "archetype-radar",

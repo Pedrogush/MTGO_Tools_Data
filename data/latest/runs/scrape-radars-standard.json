@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T04:37:39Z",
+  "generated_at": "2026-12-13T21:44:59Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 73,
-    "skipped": 82
+    "success": 74,
+    "skipped": 83
   },
   "results": [
     {
@@ -149,6 +149,14 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "standard",
+      "archetype": "abzan-yuna",
+      "path": "latest/radars/standard/abzan-yuna.json",
+      "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
       "archetype": "azorius-control",
@@ -261,11 +269,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "boros-dragons",
-      "path": "latest/radars/standard/boros-dragons.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/boros-dragons.json"
     },
     {
       "scope": "archetype-radar",
@@ -560,10 +567,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "izzet-leyline-aggro",
-      "path": "latest/radars/standard/izzet-leyline-aggro.json"
+      "path": "latest/radars/standard/izzet-leyline-aggro.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -788,6 +796,13 @@
       "format": "standard",
       "archetype": "mono-red-burn",
       "path": "latest/radars/standard/mono-red-burn.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "mono-red-control",
+      "path": "latest/radars/standard/mono-red-control.json"
     },
     {
       "scope": "archetype-radar",

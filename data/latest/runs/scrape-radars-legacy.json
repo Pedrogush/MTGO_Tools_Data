@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T04:37:20Z",
+  "generated_at": "2026-12-13T21:44:50Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 31,
-    "success": 68
+    "success": 69
   },
   "results": [
     {
@@ -628,6 +628,13 @@
       "archetype": "tron",
       "path": "latest/radars/legacy/tron.json",
       "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "bant-zenith",
+      "path": "latest/radars/legacy/bant-zenith.json"
     },
     {
       "scope": "archetype-radar",

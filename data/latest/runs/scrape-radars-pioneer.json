@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T04:37:21Z",
+  "generated_at": "2026-12-13T21:44:46Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 57,
-    "success": 43
+    "skipped": 55,
+    "success": 47
   },
   "results": [
     {
@@ -355,6 +355,13 @@
     },
     {
       "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
+      "archetype": "izzet-drake",
+      "path": "latest/radars/pioneer/izzet-drake.json"
+    },
+    {
+      "scope": "archetype-radar",
       "status": "skipped",
       "format": "pioneer",
       "archetype": "izzet-ensoul-artifact",
@@ -363,11 +370,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "izzet-lessons",
-      "path": "latest/radars/pioneer/izzet-lessons.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/izzet-lessons.json"
     },
     {
       "scope": "archetype-radar",
@@ -463,11 +469,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "mono-blue-rona-combo",
-      "path": "latest/radars/pioneer/mono-blue-rona-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/mono-blue-rona-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -724,6 +729,13 @@
       "format": "pioneer",
       "archetype": "wb",
       "path": "latest/radars/pioneer/wb.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pioneer",
+      "archetype": "wbr",
+      "path": "latest/radars/pioneer/wbr.json"
     },
     {
       "scope": "archetype-radar",

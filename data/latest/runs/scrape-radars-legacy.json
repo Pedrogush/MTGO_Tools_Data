@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-12T09:44:39Z",
+  "generated_at": "2026-12-13T04:37:20Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 30,
+    "skipped": 31,
     "success": 68
   },
   "results": [
@@ -623,10 +623,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "tron",
-      "path": "latest/radars/legacy/tron.json"
+      "path": "latest/radars/legacy/tron.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -660,6 +661,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
+      "archetype": "mono-blue-tempo",
+      "path": "latest/radars/legacy/mono-blue-tempo.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
       "archetype": "u",
       "path": "latest/radars/legacy/u.json"
     },
@@ -669,6 +677,13 @@
       "format": "legacy",
       "archetype": "ubg",
       "path": "latest/radars/legacy/ubg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "ubrg",
+      "path": "latest/radars/legacy/ubrg.json"
     },
     {
       "scope": "archetype-radar",
@@ -690,13 +705,6 @@
       "format": "legacy",
       "archetype": "wbg",
       "path": "latest/radars/legacy/wbg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "wbrg",
-      "path": "latest/radars/legacy/wbrg.json"
     },
     {
       "scope": "archetype-radar",

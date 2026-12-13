@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-12T09:45:10Z",
+  "generated_at": "2026-12-13T04:37:20Z",
   "command": "scrape-radars-vintage",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 15,
+    "skipped": 14,
     "success": 34
   },
   "results": [
@@ -27,10 +27,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "vintage",
       "archetype": "azorius-initiative",
-      "path": "latest/radars/vintage/azorius-initiative.json"
+      "path": "latest/radars/vintage/azorius-initiative.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -64,11 +65,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "vintage",
       "archetype": "counter-vine",
-      "path": "latest/radars/vintage/counter-vine.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/vintage/counter-vine.json"
     },
     {
       "scope": "archetype-radar",
@@ -276,11 +276,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "vintage",
       "archetype": "sphere-shops",
-      "path": "latest/radars/vintage/sphere-shops.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/vintage/sphere-shops.json"
     },
     {
       "scope": "archetype-radar",
@@ -304,13 +303,6 @@
       "archetype": "underworld-breach",
       "path": "latest/radars/vintage/underworld-breach.json",
       "message": "No published decks were available for radar generation."
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "vintage",
-      "archetype": "azorius-tinker",
-      "path": "latest/radars/vintage/azorius-tinker.json"
     },
     {
       "scope": "archetype-radar",

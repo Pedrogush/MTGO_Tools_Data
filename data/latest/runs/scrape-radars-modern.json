@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-12T09:44:28Z",
+  "generated_at": "2026-12-13T04:37:20Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 83,
-    "skipped": 35
+    "success": 82,
+    "skipped": 37
   },
   "results": [
     {
@@ -158,25 +158,26 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "crashing-footfalls",
-      "path": "latest/radars/modern/crashing-footfalls.json",
+      "path": "latest/radars/modern/crashing-footfalls.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "skipped",
+      "format": "modern",
+      "archetype": "death-s-shadow",
+      "path": "latest/radars/modern/death-s-shadow.json",
       "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "death-s-shadow",
-      "path": "latest/radars/modern/death-s-shadow.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "devoted-combo",
-      "path": "latest/radars/modern/devoted-combo.json"
+      "path": "latest/radars/modern/devoted-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -287,11 +288,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "grixis-control",
-      "path": "latest/radars/modern/grixis-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/grixis-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -325,10 +325,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "hammer-time",
-      "path": "latest/radars/modern/hammer-time.json"
+      "path": "latest/radars/modern/hammer-time.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -430,10 +431,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "jeskai-prowess",
-      "path": "latest/radars/modern/jeskai-prowess.json"
+      "path": "latest/radars/modern/jeskai-prowess.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -742,6 +744,20 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
+      "archetype": "g",
+      "path": "latest/radars/modern/g.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "golgari-elves",
+      "path": "latest/radars/modern/golgari-elves.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
       "archetype": "izzet",
       "path": "latest/radars/modern/izzet.json"
     },
@@ -779,13 +795,6 @@
       "format": "modern",
       "archetype": "sultai-reanimator",
       "path": "latest/radars/modern/sultai-reanimator.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "thopter-combo",
-      "path": "latest/radars/modern/thopter-combo.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T21:44:50Z",
+  "generated_at": "2026-12-14T14:14:25Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 31,
-    "success": 69
+    "skipped": 33,
+    "success": 65
   },
   "results": [
     {
@@ -137,10 +137,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "burn",
-      "path": "latest/radars/legacy/burn.json"
+      "path": "latest/radars/legacy/burn.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -507,10 +508,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "painter",
-      "path": "latest/radars/legacy/painter.json"
+      "path": "latest/radars/legacy/painter.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -661,13 +663,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "coveted-jewel-combo",
-      "path": "latest/radars/legacy/coveted-jewel-combo.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "mono-blue-tempo",
       "path": "latest/radars/legacy/mono-blue-tempo.json"
     },
@@ -677,13 +672,6 @@
       "format": "legacy",
       "archetype": "u",
       "path": "latest/radars/legacy/u.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "ubg",
-      "path": "latest/radars/legacy/ubg.json"
     },
     {
       "scope": "archetype-radar",

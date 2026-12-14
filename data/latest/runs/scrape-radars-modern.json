@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T21:44:49Z",
+  "generated_at": "2026-12-14T14:14:20Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 85,
-    "skipped": 36
+    "success": 79,
+    "skipped": 40
   },
   "results": [
     {
@@ -77,10 +77,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "azorius-control",
-      "path": "latest/radars/modern/azorius-control.json"
+      "path": "latest/radars/modern/azorius-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -393,10 +394,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "izzetcontrol",
-      "path": "latest/radars/modern/izzetcontrol.json"
+      "path": "latest/radars/modern/izzetcontrol.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -624,10 +626,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "sam-combo",
-      "path": "latest/radars/modern/sam-combo.json"
+      "path": "latest/radars/modern/sam-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -663,10 +666,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "temur-prowess",
-      "path": "latest/radars/modern/temur-prowess.json"
+      "path": "latest/radars/modern/temur-prowess.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -736,13 +740,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "death-taxes",
-      "path": "latest/radars/modern/death-taxes.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "esper-control",
       "path": "latest/radars/modern/esper-control.json"
     },
@@ -801,13 +798,6 @@
       "format": "modern",
       "archetype": "sultai-reanimator",
       "path": "latest/radars/modern/sultai-reanimator.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "ub",
-      "path": "latest/radars/modern/ub.json"
     },
     {
       "scope": "archetype-radar",

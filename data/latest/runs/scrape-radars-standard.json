@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-13T21:44:59Z",
+  "generated_at": "2026-12-14T14:14:26Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 74,
-    "skipped": 83
+    "success": 72,
+    "skipped": 85
   },
   "results": [
     {
@@ -276,10 +276,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "boros-dwarves",
-      "path": "latest/radars/standard/boros-dwarves.json"
+      "path": "latest/radars/standard/boros-dwarves.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -441,10 +442,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "golgari-midrange",
-      "path": "latest/radars/standard/golgari-midrange.json"
+      "path": "latest/radars/standard/golgari-midrange.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",

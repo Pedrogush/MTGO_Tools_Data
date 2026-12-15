@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-14T14:14:25Z",
+  "generated_at": "2026-12-15T14:00:35Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 33,
-    "success": 65
+    "skipped": 32,
+    "success": 66
   },
   "results": [
     {
@@ -159,10 +159,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "creative-technique",
-      "path": "latest/radars/legacy/creative-technique.json"
+      "path": "latest/radars/legacy/creative-technique.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -196,19 +197,17 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "dimir-control",
-      "path": "latest/radars/legacy/dimir-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/dimir-control.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "dimir-reanimator",
-      "path": "latest/radars/legacy/dimir-reanimator.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/dimir-reanimator.json"
     },
     {
       "scope": "archetype-radar",
@@ -396,11 +395,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "maverick",
-      "path": "latest/radars/legacy/maverick.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/maverick.json"
     },
     {
       "scope": "archetype-radar",
@@ -432,6 +430,13 @@
       "archetype": "mono-black-reanimator",
       "path": "latest/radars/legacy/mono-black-reanimator.json",
       "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "mono-blue-tempo",
+      "path": "latest/radars/legacy/mono-blue-tempo.json"
     },
     {
       "scope": "archetype-radar",
@@ -579,10 +584,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "sultai-depths",
-      "path": "latest/radars/legacy/sultai-depths.json"
+      "path": "latest/radars/legacy/sultai-depths.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -658,13 +664,6 @@
       "format": "legacy",
       "archetype": "brg",
       "path": "latest/radars/legacy/brg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "mono-blue-tempo",
-      "path": "latest/radars/legacy/mono-blue-tempo.json"
     },
     {
       "scope": "archetype-radar",

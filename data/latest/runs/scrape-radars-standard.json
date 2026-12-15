@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-14T14:14:26Z",
+  "generated_at": "2026-12-15T14:00:50Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 72,
-    "skipped": 85
+    "success": 75,
+    "skipped": 84
   },
   "results": [
     {
@@ -674,11 +674,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "jeskai-momo",
-      "path": "latest/radars/standard/jeskai-momo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/jeskai-momo.json"
     },
     {
       "scope": "archetype-radar",
@@ -1018,10 +1017,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "simic-landfall",
-      "path": "latest/radars/standard/simic-landfall.json"
+      "path": "latest/radars/standard/simic-landfall.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1057,11 +1057,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "sultai-reanimator",
-      "path": "latest/radars/standard/sultai-reanimator.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/sultai-reanimator.json"
     },
     {
       "scope": "archetype-radar",
@@ -1123,6 +1122,20 @@
       "archetype": "temur-stormsplitter",
       "path": "latest/radars/standard/temur-stormsplitter.json",
       "message": "No published decks were available for radar generation."
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "brg",
+      "path": "latest/radars/standard/brg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "selesnya-control",
+      "path": "latest/radars/standard/selesnya-control.json"
     },
     {
       "scope": "archetype-radar",

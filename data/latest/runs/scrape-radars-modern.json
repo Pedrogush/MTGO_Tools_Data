@@ -1,15 +1,22 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-14T14:14:20Z",
+  "generated_at": "2026-12-15T14:00:36Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 79,
-    "skipped": 40
+    "success": 82,
+    "skipped": 35
   },
   "results": [
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "4c-control",
+      "path": "latest/radars/modern/4c-control.json"
+    },
     {
       "scope": "archetype-radar",
       "status": "success",
@@ -173,11 +180,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "devoted-combo",
-      "path": "latest/radars/modern/devoted-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/devoted-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -278,6 +284,13 @@
       "format": "modern",
       "archetype": "golgari-basking-broodscale-combo",
       "path": "latest/radars/modern/golgari-basking-broodscale-combo.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "golgari-elves",
+      "path": "latest/radars/modern/golgari-elves.json"
     },
     {
       "scope": "archetype-radar",
@@ -432,11 +445,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "jeskai-prowess",
-      "path": "latest/radars/modern/jeskai-prowess.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/jeskai-prowess.json"
     },
     {
       "scope": "archetype-radar",
@@ -448,11 +460,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "jund",
-      "path": "latest/radars/modern/jund.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/jund.json"
     },
     {
       "scope": "archetype-radar",
@@ -597,11 +608,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "rakdos-hollowone",
-      "path": "latest/radars/modern/rakdos-hollowone.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/rakdos-hollowone.json"
     },
     {
       "scope": "archetype-radar",
@@ -626,11 +636,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "sam-combo",
-      "path": "latest/radars/modern/sam-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/sam-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -712,13 +721,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "4c-control",
-      "path": "latest/radars/modern/4c-control.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "4c-omnath",
       "path": "latest/radars/modern/4c-omnath.json"
     },
@@ -754,13 +756,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "golgari-elves",
-      "path": "latest/radars/modern/golgari-elves.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "izzet",
       "path": "latest/radars/modern/izzet.json"
     },
@@ -777,13 +772,6 @@
       "format": "modern",
       "archetype": "mono-white-midrange",
       "path": "latest/radars/modern/mono-white-midrange.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "r",
-      "path": "latest/radars/modern/r.json"
     },
     {
       "scope": "archetype-radar",
@@ -854,13 +842,6 @@
       "format": "modern",
       "archetype": "wub",
       "path": "latest/radars/modern/wub.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "wubrg",
-      "path": "latest/radars/modern/wubrg.json"
     },
     {
       "scope": "archetype-radar",

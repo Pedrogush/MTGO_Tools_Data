@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-15T14:00:30Z",
+  "generated_at": "2026-12-16T08:39:43Z",
   "command": "scrape-radars-pauper",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 63,
-    "skipped": 26
+    "success": 62,
+    "skipped": 29
   },
   "results": [
     {
@@ -279,10 +279,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "grixis-faeries",
-      "path": "latest/radars/pauper/grixis-faeries.json"
+      "path": "latest/radars/pauper/grixis-faeries.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -323,10 +324,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "izzet-faeries",
-      "path": "latest/radars/pauper/izzet-faeries.json"
+      "path": "latest/radars/pauper/izzet-faeries.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -390,10 +392,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "mardu-ephemerate",
-      "path": "latest/radars/pauper/mardu-ephemerate.json"
+      "path": "latest/radars/pauper/mardu-ephemerate.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -405,11 +408,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "mono-black-pestilence",
-      "path": "latest/radars/pauper/mono-black-pestilence.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/mono-black-pestilence.json"
     },
     {
       "scope": "archetype-radar",
@@ -539,10 +541,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "slivers",
-      "path": "latest/radars/pauper/slivers.json"
+      "path": "latest/radars/pauper/slivers.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -616,6 +619,20 @@
       "format": "pauper",
       "archetype": "boros-aggro",
       "path": "latest/radars/pauper/boros-aggro.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "mono-black-sacrifice",
+      "path": "latest/radars/pauper/mono-black-sacrifice.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "orzhov-aggro",
+      "path": "latest/radars/pauper/orzhov-aggro.json"
     },
     {
       "scope": "archetype-radar",

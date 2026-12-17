@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T13:12:26Z",
+  "generated_at": "2026-12-17T22:09:34Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 28,
-    "success": 66,
+    "success": 67,
     "stale-fallback": 4
   },
   "results": [
@@ -637,6 +637,13 @@
       "format": "legacy",
       "archetype": "tron",
       "path": "latest/radars/legacy/tron.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "bant-depths",
+      "path": "latest/radars/legacy/bant-depths.json"
     },
     {
       "scope": "archetype-radar",

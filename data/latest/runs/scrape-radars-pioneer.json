@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-16T21:09:11Z",
+  "generated_at": "2026-12-17T05:57:47Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 56,
-    "success": 45
+    "skipped": 57,
+    "success": 44
   },
   "results": [
     {
@@ -430,10 +430,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "jund-food",
-      "path": "latest/radars/pioneer/jund-food.json"
+      "path": "latest/radars/pioneer/jund-food.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",

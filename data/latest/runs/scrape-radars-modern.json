@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-16T21:09:17Z",
+  "generated_at": "2026-12-17T05:57:50Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 80,
-    "skipped": 35
+    "success": 78,
+    "skipped": 36
   },
   "results": [
     {
@@ -586,10 +586,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "orzhov-blink",
-      "path": "latest/radars/modern/orzhov-blink.json"
+      "path": "latest/radars/modern/orzhov-blink.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -772,13 +773,6 @@
       "format": "modern",
       "archetype": "rg",
       "path": "latest/radars/modern/rg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "sultai-reanimator",
-      "path": "latest/radars/modern/sultai-reanimator.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-16T21:09:15Z",
+  "generated_at": "2026-12-17T05:57:48Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 29,
-    "success": 69
+    "skipped": 28,
+    "success": 70
   },
   "results": [
     {
@@ -260,10 +260,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "goblins",
-      "path": "latest/radars/legacy/goblins.json"
+      "path": "latest/radars/legacy/goblins.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -274,11 +275,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "grixis-control",
-      "path": "latest/radars/legacy/grixis-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/grixis-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -511,11 +511,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "painter",
-      "path": "latest/radars/legacy/painter.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/painter.json"
     },
     {
       "scope": "archetype-radar",

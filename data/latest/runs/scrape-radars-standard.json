@@ -1,21 +1,23 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T05:57:44Z",
+  "generated_at": "2026-12-17T13:12:24Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 65,
-    "skipped": 93
+    "stale-fallback": 19,
+    "success": 51,
+    "skipped": 90
   },
   "results": [
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "4c-artifacts",
-      "path": "latest/radars/standard/4c-artifacts.json"
+      "path": "latest/radars/standard/4c-artifacts.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -134,10 +136,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "abzan-control",
-      "path": "latest/radars/standard/abzan-control.json"
+      "path": "latest/radars/standard/abzan-control.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -164,10 +167,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "azorius-enchantments",
-      "path": "latest/radars/standard/azorius-enchantments.json"
+      "path": "latest/radars/standard/azorius-enchantments.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -194,10 +198,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "azorius-tempo",
-      "path": "latest/radars/standard/azorius-tempo.json"
+      "path": "latest/radars/standard/azorius-tempo.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -240,10 +245,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "boros-angels",
-      "path": "latest/radars/standard/boros-angels.json"
+      "path": "latest/radars/standard/boros-angels.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -263,10 +269,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "boros-control",
-      "path": "latest/radars/standard/boros-control.json"
+      "path": "latest/radars/standard/boros-control.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -285,10 +292,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "boros-leyline-aggro",
-      "path": "latest/radars/standard/boros-leyline-aggro.json"
+      "path": "latest/radars/standard/boros-leyline-aggro.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -408,10 +416,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "esper-reanimator",
-      "path": "latest/radars/standard/esper-reanimator.json"
+      "path": "latest/radars/standard/esper-reanimator.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -423,10 +432,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "golgari-control",
-      "path": "latest/radars/standard/golgari-control.json"
+      "path": "latest/radars/standard/golgari-control.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -509,10 +519,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "gruul-delirium",
-      "path": "latest/radars/standard/gruul-delirium.json"
+      "path": "latest/radars/standard/gruul-delirium.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -531,10 +542,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "gruul-self-mill",
-      "path": "latest/radars/standard/gruul-self-mill.json"
+      "path": "latest/radars/standard/gruul-self-mill.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -553,18 +565,18 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "izzet-control",
-      "path": "latest/radars/standard/izzet-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/izzet-control.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "izzet-equipments",
-      "path": "latest/radars/standard/izzet-equipments.json"
+      "path": "latest/radars/standard/izzet-equipments.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -727,17 +739,19 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "mardu-cat-pact",
-      "path": "latest/radars/standard/mardu-cat-pact.json"
+      "path": "latest/radars/standard/mardu-cat-pact.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "mardu-control",
-      "path": "latest/radars/standard/mardu-control.json"
+      "path": "latest/radars/standard/mardu-control.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -757,10 +771,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "mono-black-midrange",
-      "path": "latest/radars/standard/mono-black-midrange.json"
+      "path": "latest/radars/standard/mono-black-midrange.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -802,10 +817,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "mono-red-burn",
-      "path": "latest/radars/standard/mono-red-burn.json"
+      "path": "latest/radars/standard/mono-red-burn.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -833,10 +849,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "mono-red-prowess",
-      "path": "latest/radars/standard/mono-red-prowess.json"
+      "path": "latest/radars/standard/mono-red-prowess.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -864,11 +881,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "naya-aggro",
-      "path": "latest/radars/standard/naya-aggro.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/naya-aggro.json"
     },
     {
       "scope": "archetype-radar",
@@ -959,10 +975,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "rakdos-reanimator",
-      "path": "latest/radars/standard/rakdos-reanimator.json"
+      "path": "latest/radars/standard/rakdos-reanimator.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1081,11 +1098,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "temur-harmonizer-combo",
-      "path": "latest/radars/standard/temur-harmonizer-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/temur-harmonizer-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -1097,10 +1113,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "standard",
       "archetype": "temur-lessons",
-      "path": "latest/radars/standard/temur-lessons.json"
+      "path": "latest/radars/standard/temur-lessons.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1201,6 +1218,20 @@
       "format": "standard",
       "archetype": "wu",
       "path": "latest/radars/standard/wu.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "wur",
+      "path": "latest/radars/standard/wur.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "wurg",
+      "path": "latest/radars/standard/wurg.json"
     },
     {
       "scope": "format-card-pool",

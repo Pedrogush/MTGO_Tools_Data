@@ -1,19 +1,20 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T05:57:04Z",
+  "generated_at": "2026-12-17T13:11:38Z",
   "command": "scrape-metagame-vintage",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 1
+    "stale-fallback": 1
   },
   "results": [
     {
       "scope": "metagame",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "vintage",
-      "path": "latest/metagame/vintage.json"
+      "path": "latest/metagame/vintage.json",
+      "message": "HTTP Error 403: "
     }
   ]
 }

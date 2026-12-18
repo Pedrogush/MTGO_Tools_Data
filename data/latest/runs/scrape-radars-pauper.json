@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T22:09:36Z",
+  "generated_at": "2026-12-18T05:29:55Z",
   "command": "scrape-radars-pauper",
   "status": "success",
   "max_stale_hours": 24,
@@ -305,11 +305,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "infect",
-      "path": "latest/radars/pauper/infect.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/infect.json"
     },
     {
       "scope": "archetype-radar",
@@ -336,10 +335,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "izzet-terror",
-      "path": "latest/radars/pauper/izzet-terror.json"
+      "path": "latest/radars/pauper/izzet-terror.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",

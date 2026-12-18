@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T22:09:44Z",
+  "generated_at": "2026-12-18T05:30:10Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 57,
-    "success": 44
+    "skipped": 60,
+    "success": 39
   },
   "results": [
     {
@@ -264,10 +264,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "dimir-self-bounce",
-      "path": "latest/radars/pioneer/dimir-self-bounce.json"
+      "path": "latest/radars/pioneer/dimir-self-bounce.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -279,10 +280,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "esper-control",
-      "path": "latest/radars/pioneer/esper-control.json"
+      "path": "latest/radars/pioneer/esper-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -483,10 +485,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "mono-green-ramp",
-      "path": "latest/radars/pioneer/mono-green-ramp.json"
+      "path": "latest/radars/pioneer/mono-green-ramp.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -743,22 +746,8 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pioneer",
-      "archetype": "wr",
-      "path": "latest/radars/pioneer/wr.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "pioneer",
       "archetype": "wub",
       "path": "latest/radars/pioneer/wub.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "pioneer",
-      "archetype": "wubg",
-      "path": "latest/radars/pioneer/wubg.json"
     },
     {
       "scope": "archetype-radar",

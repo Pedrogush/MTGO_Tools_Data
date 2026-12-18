@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T22:09:29Z",
+  "generated_at": "2026-12-18T05:29:57Z",
   "command": "scrape-radars-modern",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 77,
-    "skipped": 33,
+    "success": 71,
+    "skipped": 37,
     "stale-fallback": 5
   },
   "results": [
@@ -117,10 +117,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "bant-midrange",
-      "path": "latest/radars/modern/bant-midrange.json"
+      "path": "latest/radars/modern/bant-midrange.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -254,10 +255,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "esper-midrange",
-      "path": "latest/radars/modern/esper-midrange.json"
+      "path": "latest/radars/modern/esper-midrange.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -555,10 +557,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "mono-green-eldrazi",
-      "path": "latest/radars/modern/mono-green-eldrazi.json"
+      "path": "latest/radars/modern/mono-green-eldrazi.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -643,10 +646,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "saheeli-combo",
-      "path": "latest/radars/modern/saheeli-combo.json"
+      "path": "latest/radars/modern/saheeli-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -732,13 +736,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "4c-omnath",
-      "path": "latest/radars/modern/4c-omnath.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "bg",
       "path": "latest/radars/modern/bg.json"
     },
@@ -769,13 +766,6 @@
       "format": "modern",
       "archetype": "mardu-midrange",
       "path": "latest/radars/modern/mardu-midrange.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "mono-white-midrange",
-      "path": "latest/radars/modern/mono-white-midrange.json"
     },
     {
       "scope": "archetype-radar",

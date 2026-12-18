@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-17T22:09:34Z",
+  "generated_at": "2026-12-18T05:30:00Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 28,
-    "success": 67,
+    "skipped": 30,
+    "success": 66,
     "stale-fallback": 4
   },
   "results": [
@@ -240,10 +240,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "esper-control",
-      "path": "latest/radars/legacy/esper-control.json"
+      "path": "latest/radars/legacy/esper-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -271,10 +272,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "green-cloudpost",
-      "path": "latest/radars/legacy/green-cloudpost.json"
+      "path": "latest/radars/legacy/green-cloudpost.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -700,6 +702,13 @@
       "format": "legacy",
       "archetype": "ug",
       "path": "latest/radars/legacy/ug.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "ur",
+      "path": "latest/radars/legacy/ur.json"
     },
     {
       "scope": "archetype-radar",

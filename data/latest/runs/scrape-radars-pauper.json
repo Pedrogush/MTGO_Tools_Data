@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-18T05:29:55Z",
+  "generated_at": "2026-12-18T12:52:53Z",
   "command": "scrape-radars-pauper",
-  "status": "success",
+  "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "success": 58,
     "skipped": 32,
-    "stale-fallback": 2
+    "hard-failure": 2
   },
   "results": [
     {
@@ -72,7 +72,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "bant-control",
       "path": "latest/radars/pauper/bant-control.json",
@@ -343,7 +343,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "jeskai-affinity",
       "path": "latest/radars/pauper/jeskai-affinity.json",

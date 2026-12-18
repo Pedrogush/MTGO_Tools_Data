@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-18T05:30:00Z",
+  "generated_at": "2026-12-18T12:52:49Z",
   "command": "scrape-radars-legacy",
-  "status": "success",
+  "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 30,
-    "success": 66,
-    "stale-fallback": 4
+    "success": 67,
+    "hard-failure": 4
   },
   "results": [
     {
@@ -132,7 +132,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "legacy",
       "archetype": "boros-initiative",
       "path": "latest/radars/legacy/boros-initiative.json",
@@ -248,7 +248,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "legacy",
       "archetype": "esper-tempo",
       "path": "latest/radars/legacy/esper-tempo.json",
@@ -421,7 +421,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "legacy",
       "archetype": "mono-black-pox",
       "path": "latest/radars/legacy/mono-black-pox.json",
@@ -580,7 +580,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "legacy",
       "archetype": "sultai-control",
       "path": "latest/radars/legacy/sultai-control.json",
@@ -674,6 +674,13 @@
       "format": "legacy",
       "archetype": "brg",
       "path": "latest/radars/legacy/brg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "coveted-jewel-combo",
+      "path": "latest/radars/legacy/coveted-jewel-combo.json"
     },
     {
       "scope": "archetype-radar",

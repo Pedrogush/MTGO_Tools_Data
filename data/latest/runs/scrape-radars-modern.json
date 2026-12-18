@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-18T05:29:57Z",
+  "generated_at": "2026-12-18T12:52:51Z",
   "command": "scrape-radars-modern",
-  "status": "success",
+  "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 71,
+    "success": 72,
     "skipped": 37,
-    "stale-fallback": 5
+    "hard-failure": 5
   },
   "results": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "azorius-genericblink",
       "path": "latest/radars/modern/azorius-genericblink.json",
@@ -247,7 +247,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "esper-genericblink",
       "path": "latest/radars/modern/esper-genericblink.json",
@@ -286,7 +286,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "golgari-basking-broodscale-combo",
       "path": "latest/radars/modern/golgari-basking-broodscale-combo.json",
@@ -473,7 +473,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "kethis-combo",
       "path": "latest/radars/modern/kethis-combo.json",
@@ -504,7 +504,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "mardu-genericblink",
       "path": "latest/radars/modern/mardu-genericblink.json",
@@ -731,6 +731,13 @@
       "format": "modern",
       "archetype": "yawgmoth",
       "path": "latest/radars/modern/yawgmoth.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "4c-blink",
+      "path": "latest/radars/modern/4c-blink.json"
     },
     {
       "scope": "archetype-radar",

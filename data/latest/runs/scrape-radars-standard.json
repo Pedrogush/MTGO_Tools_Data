@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-18T22:02:56Z",
+  "generated_at": "2026-12-19T05:20:11Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 19,
-    "success": 51,
+    "success": 50,
     "skipped": 90
   },
   "results": [
@@ -610,18 +610,18 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "izzet-mission",
-      "path": "latest/radars/standard/izzet-mission.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/izzet-mission.json"
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "izzet-prowess",
-      "path": "latest/radars/standard/izzet-prowess.json"
+      "path": "latest/radars/standard/izzet-prowess.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1204,13 +1204,6 @@
       "format": "standard",
       "archetype": "wb",
       "path": "latest/radars/standard/wb.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "wbg",
-      "path": "latest/radars/standard/wbg.json"
     },
     {
       "scope": "archetype-radar",

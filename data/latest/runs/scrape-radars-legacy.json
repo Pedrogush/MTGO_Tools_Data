@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-18T22:02:53Z",
+  "generated_at": "2026-12-19T05:19:44Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 30,
-    "success": 67,
+    "skipped": 32,
+    "success": 64,
     "hard-failure": 4
   },
   "results": [
@@ -355,10 +355,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "jeskai-tempo",
-      "path": "latest/radars/legacy/jeskai-tempo.json"
+      "path": "latest/radars/legacy/jeskai-tempo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -488,10 +489,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "ocelot-pride-midrange",
-      "path": "latest/radars/legacy/ocelot-pride-midrange.json"
+      "path": "latest/radars/legacy/ocelot-pride-midrange.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -660,13 +662,6 @@
       "format": "legacy",
       "archetype": "bg",
       "path": "latest/radars/legacy/bg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "br",
-      "path": "latest/radars/legacy/br.json"
     },
     {
       "scope": "archetype-radar",

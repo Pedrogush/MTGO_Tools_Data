@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-19T12:17:04Z",
+  "generated_at": "2026-12-19T17:13:17Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 68,
-    "skipped": 43,
+    "success": 73,
+    "skipped": 42,
     "hard-failure": 5
   },
   "results": [
@@ -485,11 +485,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "lantern",
-      "path": "latest/radars/modern/lantern.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/lantern.json"
     },
     {
       "scope": "archetype-radar",
@@ -784,8 +783,29 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
+      "archetype": "jeskai-steel-cutter",
+      "path": "latest/radars/modern/jeskai-steel-cutter.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "mardu-hollowone",
+      "path": "latest/radars/modern/mardu-hollowone.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
       "archetype": "mardu-midrange",
       "path": "latest/radars/modern/mardu-midrange.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "mono-white-hideaway",
+      "path": "latest/radars/modern/mono-white-hideaway.json"
     },
     {
       "scope": "archetype-radar",
@@ -800,6 +820,13 @@
       "format": "modern",
       "archetype": "rg",
       "path": "latest/radars/modern/rg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "temur-midrange",
+      "path": "latest/radars/modern/temur-midrange.json"
     },
     {
       "scope": "archetype-radar",

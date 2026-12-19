@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-19T05:19:52Z",
+  "generated_at": "2026-12-19T12:17:04Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 67,
+    "success": 68,
     "skipped": 43,
     "hard-failure": 5
   },
@@ -786,6 +786,13 @@
       "format": "modern",
       "archetype": "mardu-midrange",
       "path": "latest/radars/modern/mardu-midrange.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "r",
+      "path": "latest/radars/modern/r.json"
     },
     {
       "scope": "archetype-radar",

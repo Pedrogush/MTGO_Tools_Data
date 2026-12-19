@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-19T05:19:44Z",
+  "generated_at": "2026-12-19T12:16:53Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 32,
-    "success": 64,
+    "skipped": 30,
+    "success": 67,
     "hard-failure": 4
   },
   "results": [
@@ -295,11 +295,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "helm-leyline-stompy",
-      "path": "latest/radars/legacy/helm-leyline-stompy.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/helm-leyline-stompy.json"
     },
     {
       "scope": "archetype-radar",
@@ -363,11 +362,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "jund",
-      "path": "latest/radars/legacy/jund.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/jund.json"
     },
     {
       "scope": "archetype-radar",
@@ -676,6 +674,13 @@
       "format": "legacy",
       "archetype": "coveted-jewel-combo",
       "path": "latest/radars/legacy/coveted-jewel-combo.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "esper-stoneblade",
+      "path": "latest/radars/legacy/esper-stoneblade.json"
     },
     {
       "scope": "archetype-radar",

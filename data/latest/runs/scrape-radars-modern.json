@@ -1,22 +1,23 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-19T21:24:15Z",
+  "generated_at": "2026-12-20T05:08:04Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 75,
-    "skipped": 40,
+    "skipped": 43,
+    "success": 68,
     "hard-failure": 5
   },
   "results": [
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "4c-control",
-      "path": "latest/radars/modern/4c-control.json"
+      "path": "latest/radars/modern/4c-control.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -163,17 +164,19 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "cheeri0s",
-      "path": "latest/radars/modern/cheeri0s.json"
+      "path": "latest/radars/modern/cheeri0s.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "crashing-footfalls",
-      "path": "latest/radars/modern/crashing-footfalls.json"
+      "path": "latest/radars/modern/crashing-footfalls.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -280,11 +283,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "glimpse-combo",
-      "path": "latest/radars/modern/glimpse-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/glimpse-combo.json"
     },
     {
       "scope": "archetype-radar",
@@ -583,10 +585,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "mono-red-prowess",
-      "path": "latest/radars/modern/mono-red-prowess.json"
+      "path": "latest/radars/modern/mono-red-prowess.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -753,13 +756,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "bg",
-      "path": "latest/radars/modern/bg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "br",
       "path": "latest/radars/modern/br.json"
     },
@@ -844,13 +840,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "ur",
-      "path": "latest/radars/modern/ur.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "w",
       "path": "latest/radars/modern/w.json"
     },
@@ -872,22 +861,8 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "wub",
-      "path": "latest/radars/modern/wub.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "wubrg",
       "path": "latest/radars/modern/wubrg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "wurg",
-      "path": "latest/radars/modern/wurg.json"
     },
     {
       "scope": "format-card-pool",

@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-19T21:24:13Z",
+  "generated_at": "2026-12-20T05:08:07Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 19,
-    "success": 53,
-    "skipped": 88
+    "success": 48,
+    "skipped": 92
   },
   "results": [
     {
@@ -121,10 +121,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "5c-legends",
-      "path": "latest/radars/standard/5c-legends.json"
+      "path": "latest/radars/standard/5c-legends.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -214,10 +215,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "bant-airbending-combo",
-      "path": "latest/radars/standard/bant-airbending-combo.json"
+      "path": "latest/radars/standard/bant-airbending-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -958,10 +960,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "rakdos-lizards",
-      "path": "latest/radars/standard/rakdos-lizards.json"
+      "path": "latest/radars/standard/rakdos-lizards.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1134,10 +1137,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "temur-spellementals",
-      "path": "latest/radars/standard/temur-spellementals.json"
+      "path": "latest/radars/standard/temur-spellementals.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1181,13 +1185,6 @@
       "format": "standard",
       "archetype": "ubg",
       "path": "latest/radars/standard/ubg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "ubr",
-      "path": "latest/radars/standard/ubr.json"
     },
     {
       "scope": "archetype-radar",

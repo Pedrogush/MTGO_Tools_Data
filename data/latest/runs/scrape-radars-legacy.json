@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-19T21:24:14Z",
+  "generated_at": "2026-12-20T05:08:01Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 28,
-    "success": 71,
+    "skipped": 31,
+    "success": 65,
     "hard-failure": 4
   },
   "results": [
@@ -102,10 +102,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "blue-artifacts",
-      "path": "latest/radars/legacy/blue-artifacts.json"
+      "path": "latest/radars/legacy/blue-artifacts.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -434,10 +435,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "mono-blue-tempo",
-      "path": "latest/radars/legacy/mono-blue-tempo.json"
+      "path": "latest/radars/legacy/mono-blue-tempo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -470,10 +472,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "nic-fit",
-      "path": "latest/radars/legacy/nic-fit.json"
+      "path": "latest/radars/legacy/nic-fit.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -663,13 +666,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "brg",
-      "path": "latest/radars/legacy/brg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "coveted-jewel-combo",
       "path": "latest/radars/legacy/coveted-jewel-combo.json"
     },
@@ -712,13 +708,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "ug",
-      "path": "latest/radars/legacy/ug.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "ur",
       "path": "latest/radars/legacy/ur.json"
     },
@@ -735,13 +724,6 @@
       "format": "legacy",
       "archetype": "w",
       "path": "latest/radars/legacy/w.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "wbg",
-      "path": "latest/radars/legacy/wbg.json"
     },
     {
       "scope": "archetype-radar",

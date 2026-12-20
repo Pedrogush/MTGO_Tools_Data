@@ -1,13 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-20T05:08:01Z",
+  "generated_at": "2026-12-20T12:25:21Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 31,
-    "success": 65,
+    "skipped": 29,
+    "success": 67,
+    "stale-fallback": 1,
     "hard-failure": 4
   },
   "results": [
@@ -50,10 +51,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "legacy",
       "archetype": "azorius-stoneblade",
-      "path": "latest/radars/legacy/azorius-stoneblade.json"
+      "path": "latest/radars/legacy/azorius-stoneblade.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -301,11 +303,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "high-tide",
-      "path": "latest/radars/legacy/high-tide.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/high-tide.json"
     },
     {
       "scope": "archetype-radar",
@@ -480,11 +481,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "ninjas",
-      "path": "latest/radars/legacy/ninjas.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/ninjas.json"
     },
     {
       "scope": "archetype-radar",
@@ -724,6 +724,13 @@
       "format": "legacy",
       "archetype": "w",
       "path": "latest/radars/legacy/w.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "wu",
+      "path": "latest/radars/legacy/wu.json"
     },
     {
       "scope": "archetype-radar",

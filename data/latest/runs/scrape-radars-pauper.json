@@ -1,13 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-20T05:08:14Z",
+  "generated_at": "2026-12-20T12:25:33Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 55,
-    "skipped": 33,
+    "success": 51,
+    "skipped": 32,
+    "stale-fallback": 5,
     "hard-failure": 2
   },
   "results": [
@@ -28,10 +29,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "4c-pestilence",
-      "path": "latest/radars/pauper/4c-pestilence.json"
+      "path": "latest/radars/pauper/4c-pestilence.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -88,10 +90,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "black-sacrifice",
-      "path": "latest/radars/pauper/black-sacrifice.json"
+      "path": "latest/radars/pauper/black-sacrifice.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -146,11 +149,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "devotion",
-      "path": "latest/radars/pauper/devotion.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/devotion.json"
     },
     {
       "scope": "archetype-radar",
@@ -212,10 +214,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "esper-ephemerate",
-      "path": "latest/radars/pauper/esper-ephemerate.json"
+      "path": "latest/radars/pauper/esper-ephemerate.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -474,10 +477,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "mono-white-heroic",
-      "path": "latest/radars/pauper/mono-white-heroic.json"
+      "path": "latest/radars/pauper/mono-white-heroic.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -497,10 +501,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "orzhov-ephemerate",
-      "path": "latest/radars/pauper/orzhov-ephemerate.json"
+      "path": "latest/radars/pauper/orzhov-ephemerate.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-21T05:46:15Z",
+  "generated_at": "2026-12-21T15:31:50Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 42,
-    "success": 72,
+    "skipped": 41,
+    "success": 74,
     "hard-failure": 5
   },
   "results": [
@@ -709,11 +709,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "through-the-breach",
-      "path": "latest/radars/modern/through-the-breach.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/through-the-breach.json"
     },
     {
       "scope": "archetype-radar",
@@ -820,6 +819,13 @@
       "format": "modern",
       "archetype": "mono-white-hideaway",
       "path": "latest/radars/modern/mono-white-hideaway.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "mono-white-midrange",
+      "path": "latest/radars/modern/mono-white-midrange.json"
     },
     {
       "scope": "archetype-radar",

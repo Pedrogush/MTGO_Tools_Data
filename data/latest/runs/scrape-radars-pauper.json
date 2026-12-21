@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-20T21:41:15Z",
+  "generated_at": "2026-12-21T05:46:07Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 51,
+    "success": 52,
     "skipped": 32,
-    "stale-fallback": 5,
-    "hard-failure": 2
+    "hard-failure": 6
   },
   "results": [
     {
@@ -29,7 +28,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "4c-pestilence",
       "path": "latest/radars/pauper/4c-pestilence.json",
@@ -90,11 +89,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "success",
       "format": "pauper",
       "archetype": "black-sacrifice",
-      "path": "latest/radars/pauper/black-sacrifice.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/black-sacrifice.json"
     },
     {
       "scope": "archetype-radar",
@@ -214,7 +212,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "esper-ephemerate",
       "path": "latest/radars/pauper/esper-ephemerate.json",
@@ -477,7 +475,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "mono-white-heroic",
       "path": "latest/radars/pauper/mono-white-heroic.json",
@@ -501,7 +499,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "orzhov-ephemerate",
       "path": "latest/radars/pauper/orzhov-ephemerate.json",

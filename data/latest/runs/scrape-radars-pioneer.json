@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-21T15:31:48Z",
+  "generated_at": "2026-12-22T00:41:15Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 59,
-    "success": 41
+    "skipped": 64,
+    "success": 36
   },
   "results": [
     {
@@ -164,10 +164,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "bant-scapeshift",
-      "path": "latest/radars/pioneer/bant-scapeshift.json"
+      "path": "latest/radars/pioneer/bant-scapeshift.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -256,10 +257,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "dimir-rona-combo",
-      "path": "latest/radars/pioneer/dimir-rona-combo.json"
+      "path": "latest/radars/pioneer/dimir-rona-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -332,10 +334,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "gruul-prowess",
-      "path": "latest/radars/pioneer/gruul-prowess.json"
+      "path": "latest/radars/pioneer/gruul-prowess.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -347,10 +350,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "hidden-strings",
-      "path": "latest/radars/pioneer/hidden-strings.json"
+      "path": "latest/radars/pioneer/hidden-strings.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -377,17 +381,19 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "izzet-lessons",
-      "path": "latest/radars/pioneer/izzet-lessons.json"
+      "path": "latest/radars/pioneer/izzet-lessons.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "izzet-midrange",
-      "path": "latest/radars/pioneer/izzet-midrange.json"
+      "path": "latest/radars/pioneer/izzet-midrange.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -476,11 +482,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "mono-blue-rona-combo",
-      "path": "latest/radars/pioneer/mono-blue-rona-combo.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/mono-blue-rona-combo.json"
     },
     {
       "scope": "archetype-radar",

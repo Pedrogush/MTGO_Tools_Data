@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-22T14:09:07Z",
+  "generated_at": "2026-12-22T23:12:00Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 42,
-    "stale-fallback": 1,
-    "success": 74,
-    "hard-failure": 5
+    "skipped": 41,
+    "hard-failure": 6,
+    "success": 75
   },
   "results": [
     {
@@ -22,7 +21,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "modern",
       "archetype": "4c-energy",
       "path": "latest/radars/modern/4c-energy.json",
@@ -262,11 +261,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "esper-midrange",
-      "path": "latest/radars/modern/esper-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/esper-midrange.json"
     },
     {
       "scope": "archetype-radar",

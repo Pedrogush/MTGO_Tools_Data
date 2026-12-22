@@ -1,13 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-22T14:09:09Z",
+  "generated_at": "2026-12-22T23:11:50Z",
   "command": "scrape-radars-pioneer",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 63,
-    "success": 40
+    "skipped": 62,
+    "success": 37,
+    "stale-fallback": 4
   },
   "results": [
     {
@@ -157,10 +158,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pioneer",
       "archetype": "bant-auras",
-      "path": "latest/radars/pioneer/bant-auras.json"
+      "path": "latest/radars/pioneer/bant-auras.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -374,10 +376,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pioneer",
       "archetype": "izzet-ensoul-artifact",
-      "path": "latest/radars/pioneer/izzet-ensoul-artifact.json"
+      "path": "latest/radars/pioneer/izzet-ensoul-artifact.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -475,10 +478,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pioneer",
       "archetype": "mono-black-midrange",
-      "path": "latest/radars/pioneer/mono-black-midrange.json"
+      "path": "latest/radars/pioneer/mono-black-midrange.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -541,11 +545,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pioneer",
       "archetype": "nykthos-ramp",
-      "path": "latest/radars/pioneer/nykthos-ramp.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pioneer/nykthos-ramp.json"
     },
     {
       "scope": "archetype-radar",
@@ -642,10 +645,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pioneer",
       "archetype": "selesnya-auras",
-      "path": "latest/radars/pioneer/selesnya-auras.json"
+      "path": "latest/radars/pioneer/selesnya-auras.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",

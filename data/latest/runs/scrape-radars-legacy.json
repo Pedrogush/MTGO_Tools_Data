@@ -1,23 +1,22 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-22T14:09:15Z",
+  "generated_at": "2026-12-22T23:12:02Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 32,
-    "success": 68,
+    "success": 73,
+    "skipped": 29,
     "hard-failure": 4
   },
   "results": [
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "8-cast",
-      "path": "latest/radars/legacy/8-cast.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/8-cast.json"
     },
     {
       "scope": "archetype-radar",
@@ -65,11 +64,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "bant-control",
-      "path": "latest/radars/legacy/bant-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/bant-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -489,11 +487,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "ocelot-pride-midrange",
-      "path": "latest/radars/legacy/ocelot-pride-midrange.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/ocelot-pride-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -681,6 +678,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
+      "archetype": "g",
+      "path": "latest/radars/legacy/g.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
       "archetype": "infect",
       "path": "latest/radars/legacy/infect.json"
     },
@@ -767,6 +771,13 @@
       "format": "legacy",
       "archetype": "wur",
       "path": "latest/radars/legacy/wur.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "wurg",
+      "path": "latest/radars/legacy/wurg.json"
     },
     {
       "scope": "format-card-pool",

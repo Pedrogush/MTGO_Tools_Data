@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-22T14:09:24Z",
+  "generated_at": "2026-12-22T23:12:02Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 51,
-    "skipped": 31,
+    "success": 53,
+    "skipped": 30,
     "hard-failure": 9
   },
   "results": [
@@ -140,11 +140,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "cycle-storm",
-      "path": "latest/radars/pauper/cycle-storm.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/cycle-storm.json"
     },
     {
       "scope": "archetype-radar",
@@ -645,6 +644,13 @@
       "format": "pauper",
       "archetype": "orzhov-aggro",
       "path": "latest/radars/pauper/orzhov-aggro.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "twiddle-storm",
+      "path": "latest/radars/pauper/twiddle-storm.json"
     },
     {
       "scope": "archetype-radar",

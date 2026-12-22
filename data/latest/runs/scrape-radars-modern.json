@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-22T00:41:08Z",
+  "generated_at": "2026-12-22T14:09:07Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 43,
+    "skipped": 42,
     "stale-fallback": 1,
-    "success": 72,
+    "success": 74,
     "hard-failure": 5
   },
   "results": [
@@ -314,11 +314,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "grixis-control",
-      "path": "latest/radars/modern/grixis-control.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/grixis-control.json"
     },
     {
       "scope": "archetype-radar",
@@ -753,6 +752,13 @@
       "format": "modern",
       "archetype": "abzan-blink",
       "path": "latest/radars/modern/abzan-blink.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "abzan-midrange",
+      "path": "latest/radars/modern/abzan-midrange.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,15 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-22T00:41:09Z",
+  "generated_at": "2026-12-22T14:09:24Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 48,
-    "skipped": 32,
-    "hard-failure": 6,
-    "stale-fallback": 3
+    "success": 51,
+    "skipped": 31,
+    "hard-failure": 9
   },
   "results": [
     {
@@ -52,7 +51,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "azorius-affinity",
       "path": "latest/radars/pauper/azorius-affinity.json",
@@ -440,7 +439,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "mono-blue-faeries",
       "path": "latest/radars/pauper/mono-blue-faeries.json",
@@ -510,11 +509,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "pauper",
       "archetype": "poison-storm",
-      "path": "latest/radars/pauper/poison-storm.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/pauper/poison-storm.json"
     },
     {
       "scope": "archetype-radar",
@@ -548,7 +546,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "selesnya-gates",
       "path": "latest/radars/pauper/selesnya-gates.json",
@@ -652,6 +650,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pauper",
+      "archetype": "ub",
+      "path": "latest/radars/pauper/ub.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
       "archetype": "ur",
       "path": "latest/radars/pauper/ur.json"
     },
@@ -661,6 +666,13 @@
       "format": "pauper",
       "archetype": "w",
       "path": "latest/radars/pauper/w.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "wu",
+      "path": "latest/radars/pauper/wu.json"
     },
     {
       "scope": "archetype-radar",

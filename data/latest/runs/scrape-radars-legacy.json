@@ -1,15 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-23T13:54:48Z",
+  "generated_at": "2026-12-23T23:01:23Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 69,
+    "success": 68,
     "skipped": 31,
     "hard-failure": 4,
-    "stale-fallback": 1
+    "stale-fallback": 2
   },
   "results": [
     {
@@ -164,10 +164,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "legacy",
       "archetype": "creative-technique",
-      "path": "latest/radars/legacy/creative-technique.json"
+      "path": "latest/radars/legacy/creative-technique.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",

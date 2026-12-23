@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-23T13:54:56Z",
+  "generated_at": "2026-12-23T23:01:28Z",
   "command": "scrape-radars-pioneer",
-  "status": "success",
+  "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "skipped": 64,
     "success": 35,
-    "stale-fallback": 4
+    "hard-failure": 4
   },
   "results": [
     {
@@ -160,7 +160,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pioneer",
       "archetype": "bant-auras",
       "path": "latest/radars/pioneer/bant-auras.json",
@@ -378,7 +378,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pioneer",
       "archetype": "izzet-ensoul-artifact",
       "path": "latest/radars/pioneer/izzet-ensoul-artifact.json",
@@ -480,7 +480,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pioneer",
       "archetype": "mono-black-midrange",
       "path": "latest/radars/pioneer/mono-black-midrange.json",
@@ -647,7 +647,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pioneer",
       "archetype": "selesnya-auras",
       "path": "latest/radars/pioneer/selesnya-auras.json",

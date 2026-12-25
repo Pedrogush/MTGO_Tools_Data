@@ -1,15 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-24T23:00:04Z",
+  "generated_at": "2026-12-25T06:08:51Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 13,
-    "skipped": 31,
-    "success": 44,
-    "stale-fallback": 4
+    "hard-failure": 17,
+    "skipped": 32,
+    "success": 43,
+    "stale-fallback": 1
   },
   "results": [
     {
@@ -69,7 +69,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "azorius-gates",
       "path": "latest/radars/pauper/azorius-gates.json",
@@ -284,14 +284,15 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "grixis-control",
-      "path": "latest/radars/pauper/grixis-control.json"
+      "path": "latest/radars/pauper/grixis-control.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "grixis-faeries",
       "path": "latest/radars/pauper/grixis-faeries.json",
@@ -313,10 +314,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pauper",
       "archetype": "infect",
-      "path": "latest/radars/pauper/infect.json"
+      "path": "latest/radars/pauper/infect.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -567,7 +569,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "snacker-gates",
       "path": "latest/radars/pauper/snacker-gates.json",
@@ -620,7 +622,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "walls-combo",
       "path": "latest/radars/pauper/walls-combo.json",
@@ -638,8 +640,8 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "pauper",
-      "archetype": "grixis-terror",
-      "path": "latest/radars/pauper/grixis-terror.json"
+      "archetype": "b",
+      "path": "latest/radars/pauper/b.json"
     },
     {
       "scope": "archetype-radar",
@@ -696,6 +698,13 @@
       "format": "pauper",
       "archetype": "wubr",
       "path": "latest/radars/pauper/wubr.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "wubrg",
+      "path": "latest/radars/pauper/wubrg.json"
     },
     {
       "scope": "format-card-pool",

@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-24T22:59:50Z",
+  "generated_at": "2026-12-25T06:09:10Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 19,
-    "success": 50,
-    "skipped": 91
+    "success": 48,
+    "skipped": 92
   },
   "results": [
     {
@@ -114,11 +114,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "5c-kona",
-      "path": "latest/radars/standard/5c-kona.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/5c-kona.json"
     },
     {
       "scope": "archetype-radar",
@@ -512,10 +511,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "gruul-aggro",
-      "path": "latest/radars/standard/gruul-aggro.json"
+      "path": "latest/radars/standard/gruul-aggro.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1099,10 +1099,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "temur-harmonizer-combo",
-      "path": "latest/radars/standard/temur-harmonizer-combo.json"
+      "path": "latest/radars/standard/temur-harmonizer-combo.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1191,13 +1192,6 @@
       "format": "standard",
       "archetype": "ubg",
       "path": "latest/radars/standard/ubg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "ubrg",
-      "path": "latest/radars/standard/ubrg.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-26T13:12:59Z",
+  "generated_at": "2026-12-26T21:55:26Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 17,
+    "hard-failure": 16,
     "skipped": 32,
-    "success": 42,
+    "success": 44,
     "stale-fallback": 1
   },
   "results": [
@@ -217,11 +217,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "pauper",
       "archetype": "esper-ephemerate",
-      "path": "latest/radars/pauper/esper-ephemerate.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/pauper/esper-ephemerate.json"
     },
     {
       "scope": "archetype-radar",
@@ -656,6 +655,13 @@
       "format": "pauper",
       "archetype": "ub",
       "path": "latest/radars/pauper/ub.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "pauper",
+      "archetype": "ubr",
+      "path": "latest/radars/pauper/ubr.json"
     },
     {
       "scope": "archetype-radar",

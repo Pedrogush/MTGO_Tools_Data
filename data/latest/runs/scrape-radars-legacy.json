@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-26T13:12:50Z",
+  "generated_at": "2026-12-26T21:55:24Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 62,
-    "skipped": 33,
+    "success": 63,
+    "skipped": 32,
     "hard-failure": 5,
     "stale-fallback": 1
   },
@@ -478,11 +478,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "legacy",
       "archetype": "nic-fit",
-      "path": "latest/radars/legacy/nic-fit.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/legacy/nic-fit.json"
     },
     {
       "scope": "archetype-radar",

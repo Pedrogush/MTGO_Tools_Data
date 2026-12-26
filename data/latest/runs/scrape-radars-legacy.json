@@ -1,14 +1,15 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-25T23:00:03Z",
+  "generated_at": "2026-12-26T05:59:38Z",
   "command": "scrape-radars-legacy",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "success": 67,
-    "skipped": 33,
-    "hard-failure": 5
+    "success": 61,
+    "skipped": 34,
+    "hard-failure": 5,
+    "stale-fallback": 1
   },
   "results": [
     {
@@ -141,10 +142,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "legacy",
       "archetype": "burn",
-      "path": "latest/radars/legacy/burn.json"
+      "path": "latest/radars/legacy/burn.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -298,10 +300,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "legacy",
       "archetype": "helm-leyline-stompy",
-      "path": "latest/radars/legacy/helm-leyline-stompy.json"
+      "path": "latest/radars/legacy/helm-leyline-stompy.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -662,20 +665,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "coveted-jewel-combo",
-      "path": "latest/radars/legacy/coveted-jewel-combo.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "esper-stoneblade",
-      "path": "latest/radars/legacy/esper-stoneblade.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "g",
       "path": "latest/radars/legacy/g.json"
     },
@@ -699,20 +688,6 @@
       "format": "legacy",
       "archetype": "u",
       "path": "latest/radars/legacy/u.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "ubrg",
-      "path": "latest/radars/legacy/ubrg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "ur",
-      "path": "latest/radars/legacy/ur.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-25T23:00:02Z",
+  "generated_at": "2026-12-26T05:59:38Z",
   "command": "scrape-radars-pioneer",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 67,
-    "success": 32,
+    "skipped": 68,
+    "success": 31,
     "hard-failure": 4
   },
   "results": [
@@ -527,10 +527,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "pioneer",
       "archetype": "mono-white-legends",
-      "path": "latest/radars/pioneer/mono-white-legends.json"
+      "path": "latest/radars/pioneer/mono-white-legends.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",

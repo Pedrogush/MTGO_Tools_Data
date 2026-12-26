@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-25T23:00:04Z",
+  "generated_at": "2026-12-26T05:59:41Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 43,
+    "skipped": 44,
     "hard-failure": 6,
-    "success": 72
+    "success": 68
   },
   "results": [
     {
@@ -630,10 +630,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "modern",
       "archetype": "rakdos-hollowone",
-      "path": "latest/radars/modern/rakdos-hollowone.json"
+      "path": "latest/radars/modern/rakdos-hollowone.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -743,13 +744,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "4c-blink",
-      "path": "latest/radars/modern/4c-blink.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "abzan-blink",
       "path": "latest/radars/modern/abzan-blink.json"
     },
@@ -806,20 +800,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "mardu-hollowone",
-      "path": "latest/radars/modern/mardu-hollowone.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
-      "archetype": "mono-white-hideaway",
-      "path": "latest/radars/modern/mono-white-hideaway.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "mono-white-midrange",
       "path": "latest/radars/modern/mono-white-midrange.json"
     },
@@ -841,13 +821,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
-      "archetype": "temur-midrange",
-      "path": "latest/radars/modern/temur-midrange.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "modern",
       "archetype": "ubr",
       "path": "latest/radars/modern/ubr.json"
     },
@@ -857,6 +830,13 @@
       "format": "modern",
       "archetype": "ug",
       "path": "latest/radars/modern/ug.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "ur",
+      "path": "latest/radars/modern/ur.json"
     },
     {
       "scope": "archetype-radar",

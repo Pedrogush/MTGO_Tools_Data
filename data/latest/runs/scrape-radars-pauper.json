@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-25T22:59:58Z",
+  "generated_at": "2026-12-26T05:59:31Z",
   "command": "scrape-radars-pauper",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 17,
+    "hard-failure": 18,
     "skipped": 32,
-    "success": 43,
+    "success": 41,
     "stale-fallback": 1
   },
   "results": [
@@ -284,7 +284,7 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "stale-fallback",
+      "status": "hard-failure",
       "format": "pauper",
       "archetype": "grixis-control",
       "path": "latest/radars/pauper/grixis-control.json",
@@ -392,10 +392,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "stale-fallback",
       "format": "pauper",
       "archetype": "jund-wildfire",
-      "path": "latest/radars/pauper/jund-wildfire.json"
+      "path": "latest/radars/pauper/jund-wildfire.json",
+      "message": "No deck texts were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -642,13 +643,6 @@
       "format": "pauper",
       "archetype": "b",
       "path": "latest/radars/pauper/b.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "pauper",
-      "archetype": "mono-black-sacrifice",
-      "path": "latest/radars/pauper/mono-black-sacrifice.json"
     },
     {
       "scope": "archetype-radar",

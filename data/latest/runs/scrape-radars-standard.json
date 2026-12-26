@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-25T22:59:59Z",
+  "generated_at": "2026-12-26T05:59:39Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "hard-failure": 19,
+    "hard-failure": 18,
     "success": 49,
-    "skipped": 91
+    "skipped": 92
   },
   "results": [
     {
@@ -199,11 +199,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "hard-failure",
+      "status": "success",
       "format": "standard",
       "archetype": "azorius-tempo",
-      "path": "latest/radars/standard/azorius-tempo.json",
-      "message": "No deck texts were available for radar generation."
+      "path": "latest/radars/standard/azorius-tempo.json"
     },
     {
       "scope": "archetype-radar",
@@ -648,10 +647,11 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "success",
+      "status": "skipped",
       "format": "standard",
       "archetype": "jeskai-artifacts",
-      "path": "latest/radars/standard/jeskai-artifacts.json"
+      "path": "latest/radars/standard/jeskai-artifacts.json",
+      "message": "No published decks were available for radar generation."
     },
     {
       "scope": "archetype-radar",
@@ -1161,13 +1161,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
-      "archetype": "br",
-      "path": "latest/radars/standard/br.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
       "archetype": "brg",
       "path": "latest/radars/standard/brg.json"
     },
@@ -1191,6 +1184,13 @@
       "format": "standard",
       "archetype": "ubg",
       "path": "latest/radars/standard/ubg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "w",
+      "path": "latest/radars/standard/w.json"
     },
     {
       "scope": "archetype-radar",

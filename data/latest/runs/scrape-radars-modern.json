@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-26T05:59:41Z",
+  "generated_at": "2026-12-26T13:12:57Z",
   "command": "scrape-radars-modern",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 44,
+    "skipped": 43,
     "hard-failure": 6,
-    "success": 68
+    "success": 71
   },
   "results": [
     {
@@ -201,11 +201,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "modern",
       "archetype": "dimir-murktide",
-      "path": "latest/radars/modern/dimir-murktide.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/modern/dimir-murktide.json"
     },
     {
       "scope": "archetype-radar",
@@ -821,6 +820,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "modern",
+      "archetype": "sultai-reanimator",
+      "path": "latest/radars/modern/sultai-reanimator.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
       "archetype": "ubr",
       "path": "latest/radars/modern/ubr.json"
     },
@@ -879,6 +885,13 @@
       "format": "modern",
       "archetype": "wubrg",
       "path": "latest/radars/modern/wubrg.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "modern",
+      "archetype": "wurg",
+      "path": "latest/radars/modern/wurg.json"
     },
     {
       "scope": "format-card-pool",

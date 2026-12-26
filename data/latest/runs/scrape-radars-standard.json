@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-26T05:59:39Z",
+  "generated_at": "2026-12-26T13:12:57Z",
   "command": "scrape-radars-standard",
   "status": "hard-failure",
   "max_stale_hours": 24,
   "summary": {
     "hard-failure": 18,
-    "success": 49,
-    "skipped": 92
+    "success": 50,
+    "skipped": 91
   },
   "results": [
     {
@@ -361,11 +361,10 @@
     },
     {
       "scope": "archetype-radar",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
       "archetype": "dimir-graveyard",
-      "path": "latest/radars/standard/dimir-graveyard.json",
-      "message": "No published decks were available for radar generation."
+      "path": "latest/radars/standard/dimir-graveyard.json"
     },
     {
       "scope": "archetype-radar",

@@ -1,12 +1,12 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-27T22:20:52Z",
+  "generated_at": "2026-12-28T06:44:16Z",
   "command": "scrape-radars-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "success": 53
+    "success": 50
   },
   "results": [
     {
@@ -15,6 +15,13 @@
       "format": "standard",
       "archetype": "4c-control",
       "path": "latest/radars/standard/4c-control.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "standard",
+      "archetype": "4c-kona",
+      "path": "latest/radars/standard/4c-kona.json"
     },
     {
       "scope": "archetype-radar",
@@ -36,13 +43,6 @@
       "format": "standard",
       "archetype": "5c-kona",
       "path": "latest/radars/standard/5c-kona.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "5c-reanimator",
-      "path": "latest/radars/standard/5c-reanimator.json"
     },
     {
       "scope": "archetype-radar",
@@ -223,13 +223,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
-      "archetype": "mono-black-aggro",
-      "path": "latest/radars/standard/mono-black-aggro.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
       "archetype": "mono-green-landfall",
       "path": "latest/radars/standard/mono-green-landfall.json"
     },
@@ -314,13 +307,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "standard",
-      "archetype": "ub",
-      "path": "latest/radars/standard/ub.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
       "archetype": "w",
       "path": "latest/radars/standard/w.json"
     },
@@ -351,13 +337,6 @@
       "format": "standard",
       "archetype": "wr",
       "path": "latest/radars/standard/wr.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "standard",
-      "archetype": "wrg",
-      "path": "latest/radars/standard/wrg.json"
     },
     {
       "scope": "archetype-radar",

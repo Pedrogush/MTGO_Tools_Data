@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2026-12-29T20:02:01Z",
+  "generated_at": "2026-12-30T06:36:06Z",
   "command": "scrape-radars-legacy",
   "status": "success",
   "max_stale_hours": 24,
@@ -9,6 +9,13 @@
     "success": 68
   },
   "results": [
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "4c-loam",
+      "path": "latest/radars/legacy/4c-loam.json"
+    },
     {
       "scope": "archetype-radar",
       "status": "success",
@@ -57,6 +64,20 @@
       "format": "legacy",
       "archetype": "beanstalk-control-non-yorion",
       "path": "latest/radars/legacy/beanstalk-control-non-yorion.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "beanstalk-control-yorion",
+      "path": "latest/radars/legacy/beanstalk-control-yorion.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
+      "archetype": "bg",
+      "path": "latest/radars/legacy/bg.json"
     },
     {
       "scope": "archetype-radar",
@@ -174,13 +195,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "grixis-control",
-      "path": "latest/radars/legacy/grixis-control.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "grixis-tempo",
       "path": "latest/radars/legacy/grixis-tempo.json"
     },
@@ -272,6 +286,13 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
+      "archetype": "mono-black-reanimator",
+      "path": "latest/radars/legacy/mono-black-reanimator.json"
+    },
+    {
+      "scope": "archetype-radar",
+      "status": "success",
+      "format": "legacy",
       "archetype": "mono-green-depths",
       "path": "latest/radars/legacy/mono-green-depths.json"
     },
@@ -309,13 +330,6 @@
       "format": "legacy",
       "archetype": "ninjas",
       "path": "latest/radars/legacy/ninjas.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "ocelot-pride-midrange",
-      "path": "latest/radars/legacy/ocelot-pride-midrange.json"
     },
     {
       "scope": "archetype-radar",
@@ -433,13 +447,6 @@
       "scope": "archetype-radar",
       "status": "success",
       "format": "legacy",
-      "archetype": "urg",
-      "path": "latest/radars/legacy/urg.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
       "archetype": "wb",
       "path": "latest/radars/legacy/wb.json"
     },
@@ -470,13 +477,6 @@
       "format": "legacy",
       "archetype": "wur",
       "path": "latest/radars/legacy/wur.json"
-    },
-    {
-      "scope": "archetype-radar",
-      "status": "success",
-      "format": "legacy",
-      "archetype": "wurg",
-      "path": "latest/radars/legacy/wurg.json"
     },
     {
       "scope": "format-card-pool",

@@ -1,21 +1,28 @@
 {
   "schema_version": "1",
   "kind": "publisher_run",
-  "generated_at": "2027-01-02T06:27:34Z",
+  "generated_at": "2027-01-02T18:27:41Z",
   "command": "scrape-mtgo-decklists-standard",
   "status": "success",
   "max_stale_hours": 24,
   "summary": {
-    "skipped": 1,
-    "success": 2,
+    "success": 4,
     "cached": 14
   },
   "results": [
     {
       "scope": "mtgo-event",
-      "status": "skipped",
+      "status": "success",
       "format": "standard",
-      "message": "https://api.videreproject.com/decks?event_id=12863329: Event returned no decklists."
+      "path": "archive/mtgo-decklists/standard/n2126453979.json",
+      "message": "Cached 4/4 decks."
+    },
+    {
+      "scope": "mtgo-event",
+      "status": "success",
+      "format": "standard",
+      "path": "archive/mtgo-decklists/standard/12863329.json",
+      "message": "Cached 32/32 decks."
     },
     {
       "scope": "mtgo-event",
